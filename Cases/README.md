@@ -1,0 +1,1 @@
+The novel-specific pilot remains in Cases/NovelPilot.lean on the research branch. It is intentionally excluded from the default general-theory import in MiracleProof.lean; the general theory and synthetic examples are developed independently before the novel benchmark is reintroduced.

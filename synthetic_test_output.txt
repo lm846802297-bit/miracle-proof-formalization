@@ -1,0 +1,11 @@
+test_bounded_unsat_does_not_imply_global_unsat (tests.test_synthetic_models.ExplanationCoverageTests.test_bounded_unsat_does_not_imply_global_unsat) ... ok
+test_complete_bound_contains_the_witness (tests.test_synthetic_models.ExplanationCoverageTests.test_complete_bound_contains_the_witness) ... ok
+test_identity_space_restores_coverage (tests.test_synthetic_models.ExplanationCoverageTests.test_identity_space_restores_coverage) ... ok
+test_incomplete_space_is_not_complete (tests.test_synthetic_models.ExplanationCoverageTests.test_incomplete_space_is_not_complete) ... ok
+test_incomplete_space_returns_no_candidate (tests.test_synthetic_models.ExplanationCoverageTests.test_incomplete_space_returns_no_candidate) ... ok
+test_omitted_ordinary_mechanism_is_a_real_witness (tests.test_synthetic_models.ExplanationCoverageTests.test_omitted_ordinary_mechanism_is_a_real_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
