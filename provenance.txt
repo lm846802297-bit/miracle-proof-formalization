@@ -1,0 +1,19 @@
+Source PDF SHA-256: b90ed91df90a5aac770cdba60d453d9976af3c0a071ad4d684e8c5bb2576ecbe
+Source PDF size: 22296421 bytes
+Source PDF pages: 307
+Analysis timestamp (UTC): 2026-12-10T05:06:32Z
+OS: Linux 6.18.64 x86_64
+CPU: AMD EPYC 9V74, 5 visible vCPUs
+Lean: not installed
+Lake: not installed
+Outbound DNS to github.com: unavailable
+Lean code status: draft, not compiled
+Target Lean toolchain: leanprover/lean4:v4.30.0
+Target Mathlib tag: v4.30.0
+SMT solver: not installed
+Independent finite check of H1 integer constraints: 0 satisfying assignments for N=12..20 and K=0..N-11
+Lean compilation: not run
+H1 SMT-LIB model SHA-256: f02c5d977f4dc99cdef650327c0022c5bdd9ce44d695c21afee370a47480fdc1
+H1 finite enumeration: 54 integer assignments checked; 0 satisfy the additional-pig condition
+MiracleProof.lean SHA-256: 216c46f7f44438ed15dc7f0cc12c6fa77c21a56d93ff5658b1f5c2d2835cd28a
+README SHA-256: 6a6e0fb8904337ccc11634156c5cd331e32106aee7e54da89917cd1209b71af2
