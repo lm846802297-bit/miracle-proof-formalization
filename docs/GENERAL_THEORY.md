@@ -111,7 +111,7 @@ The exact event vocabulary and any finite bounds must be justified from the stor
 1. Textual facts and declared ordinary laws define the case constraints.
 2. A symbolic event-history representation covers every ordinary trick.
 3. Lean proves the coverage contract; soundness can be added for positive candidate interpretation.
-4. SAT/SMT or direct Lean reasoning refutes all histories satisfying the ordinary constraints.
+4. SAT/SMT or direct Lean reasoning refutes an over-approximation containing every ordinary history.
 5. A checked certificate validates the solver's UNSAT result.
 6. The story-level classification theorem and evidence consistency yield the miracle theorem.
 

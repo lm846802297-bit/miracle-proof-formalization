@@ -1,22 +1,23 @@
 Project: miracle-proof-formalization
-Milestone: coverage-only exclusion theorem and over-approximating trick spaces
+Milestone: coverage-only symbolic and global over-approximation proofs
 Date: 2026-12-10
 Repository: https://github.com/lm846802297-bit/miracle-proof-formalization
 Branch: research/general-explanation-space-20261210
 PR: #3 (Draft)
-Previous scope-refocus commit: e62b7899ee14c667dc54f284da66c55dde029f9a
+Previous committed milestone: 9731a2e1bda7268367ba32fe699e0237df551794
 
-Research object remains fixed:
+Fixed research object:
 Prove that a honkaku mystery contains a miracle by excluding every ordinary trick under the story's clues and rules.
 
 Mathematical refinement:
-- Proved in Lean source that representation coverage alone suffices for the negative exclusion direction.
-- Representation soundness remains required for a two-way equivalence and for interpreting a positive represented candidate as a genuine ordinary trick.
-- The exclusion representation may over-approximate ordinary histories. Extra spurious histories can prevent an UNSAT result, but cannot make a successful UNSAT result unsound if every ordinary history is covered.
-- Updated the main miracle theorem to require coverage but not soundness.
+- Added a coverage-only symbolic exclusion theorem. Soundness is optional for the negative direction.
+- Added GlobalOverApproximation, requiring every ordinary evidence-compatible history to satisfy the encoded formula.
+- Added a checked-UNSAT certificate theorem for global over-approximations.
+- Added an end-to-end story-model adequacy plus checked-UNSAT pipeline theorem.
+- Retained exact GlobalEncoding for two-way equivalence.
+- Updated theory and formal specification to distinguish exclusion from positive-candidate interpretation.
 
 Validation:
-- This update changes Lean source and documentation only.
 - Lean 4.30.0 / Mathlib v4.30.0 compilation has not been run.
-- The six Python finite controls from the previous milestone remain the latest executed test result.
-- No kernel-checked or solver-certified result is claimed for this commit.
+- The six finite Python controls from the earlier milestone remain the latest executed tests.
+- No Lean kernel or solver certificate result is claimed for this update.

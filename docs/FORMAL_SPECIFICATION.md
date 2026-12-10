@@ -50,9 +50,9 @@ D(a,h)\Rightarrow O(h).
 
 Soundness plus coverage gives the two-way equivalence between ordinary explanations and symbolic candidates. Soundness is needed to interpret a positive candidate as a genuine ordinary trick; it is not needed for the negative exclusion implication.
 
-## 3. Global encoding
+## 3. Global over-approximation and certificates
 
-A global encoding F(h) may be an over-approximation, provided:
+A global formula F(h) need only cover every ordinary explanation:
 \[
 B(h)\land E(h)\land O(h)\Rightarrow F(h).
 \]
@@ -62,12 +62,7 @@ Then:
 \neg\exists h,F(h)\Rightarrow\neg\operatorname{Ord}(P).
 \]
 
-If a two-way equivalence is desired, additionally prove:
-\[
-F(h)\Rightarrow B(h)\land E(h)\land O(h).
-\]
-
-A checked proof of \(\neg\exists h,F(h)\) then establishes ordinary-trick exclusion.
+The reverse implication \(F(h)\Rightarrow B(h)\land E(h)\land O(h)\) is optional and is required only for exact equivalence. A checked UNSAT certificate for the over-approximation is sufficient for ordinary-trick exclusion.
 
 ## 4. Miracle inference
 
@@ -107,7 +102,7 @@ Every accepted story fact used as a constraint must be traceable to its source l
 
 ## 7. Lean implementation
 
-- MiracleProof/Core.lean: ordinary histories and symbolic trick-space contracts.
+- MiracleProof/Core.lean: ordinary histories, symbolic coverage, optional soundness, and global over-approximation.
 - MiracleProof/MysteryCase.lean: miracle classification and the main miracle-existence theorem.
-- MiracleProof/Certificates.lean: verified UNSAT certificates.
+- MiracleProof/Certificates.lean: checked-UNSAT certificates for exact encodings and over-approximations.
 - MiracleProof/Pipeline.lean: end-to-end exclusion.

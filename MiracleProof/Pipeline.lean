@@ -35,4 +35,19 @@ theorem no_real_ordinary_of_verified_unsat_certificate
   apply no_real_ordinary_of_adequacy_bridge P A
   exact no_ordinary_of_verified_unsat_certificate P Q C c hVerified
 
+/-- End-to-end global over-approximation route:
+    every real ordinary story history maps into the formal over-approximation,
+    whose checked UNSAT certificate excludes the real ordinary class. -/
+theorem no_real_ordinary_of_verified_overapprox_certificate
+    {RealHistory : Type}
+    (P : OrdinaryProblem)
+    (A : ExternalAdequacy RealHistory P)
+    (Q : GlobalOverApproximation P)
+    (C : UnsatCertificateChecker P.History Q.encodedModel)
+    (c : C.Certificate)
+    (hVerified : C.verify c = true) :
+    not (HasRealOrdinaryExplanation A) := by
+  apply no_real_ordinary_of_adequacy_bridge P A
+  exact no_ordinary_of_verified_overapprox_certificate P Q C c hVerified
+
 end MiracleProof

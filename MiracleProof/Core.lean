@@ -122,6 +122,23 @@ theorem ordinary_iff_encoded_model
     rcases Q.sound h hModel with ⟨hValid, hEvidence, hOrdinary⟩
     exact ⟨h, hValid, hEvidence, hOrdinary⟩
 
+/-- A global formula may over-approximate the ordinary explanation class.
+    Every genuine ordinary history must satisfy the formula; extra models are
+    allowed and only make an UNSAT proof harder. -/
+structure GlobalOverApproximation (P : OrdinaryProblem) where
+  encodedModel : P.History -> Prop
+  covers : forall h, P.admissible h -> P.evidence h -> P.ordinary h ->
+    encodedModel h
+
+theorem no_ordinary_of_empty_global_overapproximation
+    (P : OrdinaryProblem)
+    (Q : GlobalOverApproximation P)
+    (hEmpty : not (Exists (fun h => Q.encodedModel h))) :
+    not (HasOrdinaryExplanation P) := by
+  intro hOrdinary
+  rcases hOrdinary with ⟨h, hValid, hEvidence, hOrdinary⟩
+  exact hEmpty ⟨h, Q.covers h hValid hEvidence hOrdinary⟩
+
 /-- A bounded search region is globally complete only if every ordinary
     evidence-compatible history lies inside it. -/
 structure CompletenessBound (P : OrdinaryProblem) where
