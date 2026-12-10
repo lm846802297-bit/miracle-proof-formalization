@@ -74,17 +74,30 @@ theorem ordinary_iff_some_candidate
     rcases hCandidate with ⟨a, h, hValid, hEvidence, hRepresents⟩
     exact ⟨h, hValid, hEvidence, hSound a h hRepresents⟩
 
-/-- Refuting every symbolic candidate excludes all ordinary explanations,
-    but only when representation soundness and coverage have been proved. -/
+/-- Coverage alone gives a symbolic candidate for every ordinary
+    evidence-compatible history. Soundness is not needed in this direction. -/
+theorem ordinary_implies_some_candidate
+    (P : OrdinaryProblem)
+    (S : ExplanationSpace P)
+    (hCoverage : RepresentationCoverage P S)
+    (hOrdinary : HasOrdinaryExplanation P) :
+    Exists (fun a => CandidateConsistent P S a) := by
+  rcases hOrdinary with ⟨h, hValid, hEvidence, hOrdinary⟩
+  rcases hCoverage h hValid hEvidence hOrdinary with ⟨a, hRepresents⟩
+  exact ⟨a, h, hValid, hEvidence, hRepresents⟩
+
+/-- For exclusion, coverage is sufficient: if every ordinary history is
+    represented and every represented candidate is refuted, no ordinary
+    explanation exists. The representation may over-approximate the ordinary
+    class; spurious candidates can make exclusion harder, never unsound. -/
 theorem no_ordinary_of_all_candidates_refuted
     (P : OrdinaryProblem)
     (S : ExplanationSpace P)
-    (hSound : RepresentationSoundness P S)
     (hCoverage : RepresentationCoverage P S)
     (hRefute : forall a, not (CandidateConsistent P S a)) :
     not (HasOrdinaryExplanation P) := by
   intro hOrdinary
-  rcases (ordinary_iff_some_candidate P S hSound hCoverage).mp hOrdinary with
+  rcases ordinary_implies_some_candidate P S hCoverage hOrdinary with
     ⟨a, hCandidate⟩
   exact hRefute a hCandidate
 

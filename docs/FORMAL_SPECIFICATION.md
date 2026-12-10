@@ -12,7 +12,6 @@ A case is based on:
 \[
 \operatorname{Ord}(P):=\exists h\in H,\ B(h)\land E(h)\land O(h).
 \]
-
 \[
 \operatorname{Mir}(P):=\exists h\in H,\ B(h)\land E(h)\land M(h).
 \]
@@ -21,12 +20,7 @@ A case is based on:
 
 Let A be the type of symbolic trick descriptions and D(a,h) mean that a denotes history h.
 
-Soundness:
-\[
-D(a,h)\Rightarrow O(h).
-\]
-
-Evidence-relative coverage:
+Coverage:
 \[
 B(h)\land E(h)\land O(h)\Rightarrow\exists a\in A:D(a,h).
 \]
@@ -36,26 +30,43 @@ Candidate consistency:
 \operatorname{Cand}(a):=\exists h,\ B(h)\land E(h)\land D(a,h).
 \]
 
-The equivalence theorem is:
+Coverage gives the one-way implication:
 \[
-\operatorname{Ord}(P)\iff\exists a\in A:\operatorname{Cand}(a).
+\operatorname{Ord}(P)\Rightarrow\exists a\in A:\operatorname{Cand}(a).
 \]
 
-This is the formal response to the unanticipated \(T_{n+1}\): the model covers histories by their structure and constraints, rather than by a finite list of known trick names.
-
-## 3. Main exclusion theorem
-
-If soundness and coverage hold, then:
+Therefore:
 \[
-\left(\forall a\in A,\ \neg\operatorname{Cand}(a)\right)
-\Rightarrow
-\neg\operatorname{Ord}(P).
+\left(\forall a\in A,\neg\operatorname{Cand}(a)\right)
+\Rightarrow\neg\operatorname{Ord}(P).
 \]
 
-A global encoding F(h) is acceptable only if:
+This is sufficient for the project's exclusion goal. The representation may over-approximate ordinary tricks and include spurious histories. If the over-approximation is also empty under the clues, then the genuine ordinary-trick space is empty.
+
+Optional soundness:
 \[
-F(h)\iff B(h)\land E(h)\land O(h).
+D(a,h)\Rightarrow O(h).
 \]
+
+Soundness plus coverage gives the two-way equivalence between ordinary explanations and symbolic candidates. Soundness is needed to interpret a positive candidate as a genuine ordinary trick; it is not needed for the negative exclusion implication.
+
+## 3. Global encoding
+
+A global encoding F(h) may be an over-approximation, provided:
+\[
+B(h)\land E(h)\land O(h)\Rightarrow F(h).
+\]
+
+Then:
+\[
+\neg\exists h,F(h)\Rightarrow\neg\operatorname{Ord}(P).
+\]
+
+If a two-way equivalence is desired, additionally prove:
+\[
+F(h)\Rightarrow B(h)\land E(h)\land O(h).
+\]
+
 A checked proof of \(\neg\exists h,F(h)\) then establishes ordinary-trick exclusion.
 
 ## 4. Miracle inference
@@ -76,7 +87,7 @@ Then:
 \neg\operatorname{Ord}(P)\Rightarrow\operatorname{Mir}(P).
 \]
 
-This makes the intended inference explicit and prevents an incomplete trick list from being mistaken for proof of miracle.
+This prevents an incomplete trick list from being mistaken for proof of miracle.
 
 ## 5. Bounded search
 
@@ -92,7 +103,7 @@ has been proved, or a completeness threshold/cutoff theorem supplies the equival
 
 ## 6. Source-to-model adequacy
 
-Every accepted story fact used as a constraint must be traceable to its source location. Every ordinary background rule must be stated explicitly. The formal event-history language must represent every ordinary action allowed by those rules. This is the case-specific coverage argument.
+Every accepted story fact used as a constraint must be traceable to its source location. Every ordinary background rule must be stated explicitly. The formal event-history language must cover every ordinary action allowed by those rules. This is the case-specific coverage argument.
 
 ## 7. Lean implementation
 

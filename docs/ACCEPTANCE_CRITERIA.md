@@ -3,11 +3,11 @@
 ## Mathematical target
 - [ ] Define the mystery's story-consistent history space.
 - [ ] Define ordinary tricks by event histories and ordinary rules, not by a finite list of named tricks.
-- [ ] Prove representation soundness.
 - [ ] Prove representation coverage, including unanticipated trick descriptions.
-- [ ] Prove the ordinary-trick constraint system has no model.
+- [ ] Prove that the represented over-approximation has no model under the story's clues.
 - [ ] State and prove the story-level ordinary/miracle classification.
 - [ ] Establish evidence consistency and derive existence of a miracle history.
+- [ ] Prove representation soundness if positive candidates are to be interpreted as genuine ordinary tricks.
 
 ## Synthetic controls
 - [x] Omitted-trick example: no symbolic candidate can coexist with a real ordinary witness when coverage fails.

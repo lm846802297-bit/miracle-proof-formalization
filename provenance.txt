@@ -1,22 +1,22 @@
 Project: miracle-proof-formalization
-Milestone: refocus on the original mystery-fiction miracle-proof problem
+Milestone: coverage-only exclusion theorem and over-approximating trick spaces
 Date: 2026-12-10
 Repository: https://github.com/lm846802297-bit/miracle-proof-formalization
 Branch: research/general-explanation-space-20261210
 PR: #3 (Draft)
-Base main commit: 04d31ebfb17a4f846d5799de220c71d720f219b8
-Previous theory milestone: aeeb459a441f712bbcc6de46c308af0145e617fc
+Previous scope-refocus commit: e62b7899ee14c667dc54f284da66c55dde029f9a
 
-Fixed research object:
-Prove, in a honkaku mystery, that every ordinary trick is impossible and infer a miracle from the story's independently stated exhaustive classification. General theory remains restricted to this problem. No originality or publication-novelty requirement.
+Research object remains fixed:
+Prove that a honkaku mystery contains a miracle by excluding every ordinary trick under the story's clues and rules.
 
-This update:
-- Rewrote README and theory/specification/research-plan documents to fix the mystery-fiction scope.
-- Added MiracleProof/MysteryCase.lean with the main miracle-existence theorem.
-- Added the new module to the default import.
-- Retained the soundness/coverage distinction and the finite omitted-trick negative control.
-- Kept the novel-specific pilot separate pending kernel validation.
+Mathematical refinement:
+- Proved in Lean source that representation coverage alone suffices for the negative exclusion direction.
+- Representation soundness remains required for a two-way equivalence and for interpreting a positive represented candidate as a genuine ordinary trick.
+- The exclusion representation may over-approximate ordinary histories. Extra spurious histories can prevent an UNSAT result, but cannot make a successful UNSAT result unsound if every ordinary history is covered.
+- Updated the main miracle theorem to require coverage but not soundness.
 
-Environment and previous synthetic tests:
-The previous milestone recorded Debian GNU/Linux 13.3, Linux x86_64, Python 3.13.5, and 6/6 finite Python tests passing.
-Lean 4.30.0 / Mathlib v4.30.0 compilation and solver-certificate validation remain pending. No Lean kernel result is claimed for the new MysteryCase module.
+Validation:
+- This update changes Lean source and documentation only.
+- Lean 4.30.0 / Mathlib v4.30.0 compilation has not been run.
+- The six Python finite controls from the previous milestone remain the latest executed test result.
+- No kernel-checked or solver-certified result is claimed for this commit.

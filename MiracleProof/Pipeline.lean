@@ -6,7 +6,7 @@ import MiracleProof.ExternalAdequacy
 namespace MiracleProof
 
 /-- End-to-end symbolic route:
-    real-domain adequacy + representation soundness + representation coverage
+    story-model adequacy + representation coverage
     + refutation of every symbolic candidate excludes every real ordinary
     explanation. -/
 theorem no_real_ordinary_of_symbolic_refutation
@@ -14,12 +14,11 @@ theorem no_real_ordinary_of_symbolic_refutation
     (P : OrdinaryProblem)
     (A : ExternalAdequacy RealHistory P)
     (S : ExplanationSpace P)
-    (hSound : RepresentationSoundness P S)
     (hCoverage : RepresentationCoverage P S)
     (hRefute : forall a, not (CandidateConsistent P S a)) :
     not (HasRealOrdinaryExplanation A) := by
   apply no_real_ordinary_of_adequacy_bridge P A
-  exact no_ordinary_of_all_candidates_refuted P S hSound hCoverage hRefute
+  exact no_ordinary_of_all_candidates_refuted P S hCoverage hRefute
 
 /-- End-to-end global-query route:
     real-domain adequacy + a faithful global encoding + an independently

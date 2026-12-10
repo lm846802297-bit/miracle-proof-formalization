@@ -16,73 +16,74 @@ Let:
 - O(h): the history is realizable through an ordinary trick;
 - M(h): the history realizes the miracle proposition considered by the story.
 
-Define the ordinary explanation space:
-
+Define:
 \[
 \Omega_O(B,E)=\{h\in H:B(h)\land E(h)\land O(h)\}.
 \]
 
-The central proof obligation is:
-
-\[
-\boxed{\Omega_O(B,E)=\varnothing.}
-\]
+The central proof obligation is \(\Omega_O(B,E)=\varnothing\).
 
 ## 3. The unseen-trick problem
 
 A finite list of known tricks cannot establish completeness. There may always be a further possibility \(T_{n+1}\).
 
-The formal strategy is to represent a trick by its complete event history rather than by a name or genre label. A symbolic hypothesis \(a\) denotes one or more concrete histories through \(D(a,h)\).
+Represent a trick by its complete event history rather than by a name or genre label. A symbolic hypothesis \(a\) denotes one or more concrete histories through \(D(a,h)\).
 
-Two obligations are separate:
+### Coverage: the essential condition for exclusion
 
-**Soundness**
-\[
-D(a,h)\Rightarrow O(h).
-\]
-
-Every represented model is genuinely an ordinary trick.
-
-**Coverage**
 \[
 B(h)\land E(h)\land O(h)\Rightarrow
 \exists a\in A:D(a,h).
 \]
 
-Every ordinary trick compatible with the story's clues is represented, including tricks that were not anticipated by the investigators.
+Every ordinary trick compatible with the story's clues must be represented, including tricks not anticipated by the investigators.
 
-Under these contracts:
-
+Under coverage alone:
 \[
-\exists h:B(h)\land E(h)\land O(h)
-\iff
+\operatorname{Ord}(P)\Rightarrow
 \exists a\in A:\operatorname{Candidate}(a).
 \]
 
-Consequently, refuting every symbolic candidate excludes the entire ordinary-trick space. The hypothesis type A may be infinite; named-trick enumeration is unnecessary.
+Therefore:
+\[
+\left(\forall a\in A,\neg\operatorname{Candidate}(a)\right)
+\Rightarrow\neg\operatorname{Ord}(P).
+\]
+
+This direction does not require every represented history to be an actual ordinary trick. The symbolic representation may deliberately over-approximate the ordinary class. It can contain spurious or physically unrealizable histories; these only make it harder to prove that the represented space is empty. If even this larger space has no candidate, the ordinary class is empty as well.
+
+### Soundness: an additional condition for exact characterization
+
+\[
+D(a,h)\Rightarrow O(h).
+\]
+
+Soundness ensures every represented history is a genuine ordinary trick. Together with coverage it yields the two-way equivalence:
+\[
+\operatorname{Ord}(P)\iff
+\exists a\in A:\operatorname{Candidate}(a).
+\]
+
+For the original goal of proving absence, coverage is mandatory and soundness is optional. For explaining or validating a positive candidate as a genuine trick, soundness is also needed.
 
 The central mathematical work is to construct A and D from a sufficiently expressive event-history language and prove coverage. Merely declaring coverage as an assumption does not solve the problem.
 
 ## 4. From ordinary-trick exclusion to miracle
 
 The miracle predicate M is specified independently of O. The inference requires the story-level classification:
-
 \[
 B(h)\land E(h)\Rightarrow O(h)\lor M(h),
 \]
-
 together with disjointness of O and M and evidence consistency:
-
 \[
 \exists h:B(h)\land E(h).
 \]
 
 Then:
-
 \[
 \boxed{
 \Omega_O(B,E)=\varnothing
-\quad\Longrightarrow\quad
+\Longrightarrow
 \exists h:B(h)\land E(h)\land M(h).
 }
 \]
@@ -93,7 +94,7 @@ This is a theorem about the story's stated classification and evidence. It does 
 
 The representation should be built from structural ingredients, not a catalogue of trick names:
 
-- finite or explicitly bounded story agents and objects;
+- story agents and objects;
 - object identity, possession, transfer, concealment, and state changes;
 - actions and their preconditions/effects;
 - locations, reachability, visibility, and access;
@@ -108,8 +109,8 @@ The exact event vocabulary and any finite bounds must be justified from the stor
 ## 6. Proof architecture
 
 1. Textual facts and declared ordinary laws define the case constraints.
-2. A complete symbolic event-history representation covers every ordinary trick.
-3. Lean proves the representation contracts.
+2. A symbolic event-history representation covers every ordinary trick.
+3. Lean proves the coverage contract; soundness can be added for positive candidate interpretation.
 4. SAT/SMT or direct Lean reasoning refutes all histories satisfying the ordinary constraints.
 5. A checked certificate validates the solver's UNSAT result.
 6. The story-level classification theorem and evidence consistency yield the miracle theorem.

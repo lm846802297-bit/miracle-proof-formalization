@@ -35,4 +35,6 @@ Six finite Python tests passed. They validate the finite controls only. Lean com
 
 ## Meaning for the original problem
 
-The controls establish the logical test that any proposed proof of miracle must pass: it must establish coverage of ordinary tricks before using their exclusion. These tests do not yet prove the novel's miracle.
+Coverage is the indispensable condition: every actual ordinary trick must occur in the represented space. Soundness is useful for recognizing a positive candidate as an actual trick, but the negative exclusion proof can use an over-approximation. If even that larger represented space is inconsistent with the clues, every genuine ordinary trick is excluded.
+
+These controls do not yet prove the novel's miracle.

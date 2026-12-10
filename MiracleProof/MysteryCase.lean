@@ -45,19 +45,18 @@ theorem exists_miracle_of_no_ordinary_trick
     miracle_of_no_ordinary_trick C hNoOrdinary h hAdmissible hEvidence⟩
 
 /-- Main theorem for the project:
-    a sound and complete symbolic space of ordinary tricks, together with
+    a coverage-complete (possibly over-approximating) symbolic space of ordinary tricks, together with
     a refutation of every evidence-compatible candidate, proves that the
     mystery case contains a miracle history. The hypothesis type may be
     infinite; no list of named tricks is required. -/
 theorem miracle_of_refuting_complete_trick_space
     (C : MysteryCase)
     (S : ExplanationSpace C.problem)
-    (hSound : RepresentationSoundness C.problem S)
     (hCoverage : RepresentationCoverage C.problem S)
     (hRefute : forall a, not (CandidateConsistent C.problem S a)) :
     HasMiracle C := by
   apply exists_miracle_of_no_ordinary_trick C
   exact no_ordinary_of_all_candidates_refuted
-    C.problem S hSound hCoverage hRefute
+    C.problem S hCoverage hRefute
 
 end MiracleProof
