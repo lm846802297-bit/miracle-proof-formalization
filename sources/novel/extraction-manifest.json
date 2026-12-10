@@ -1,0 +1,1972 @@
+{
+  "source_sha256": "b90ed91df90a5aac770cdba60d453d9976af3c0a071ad4d684e8c5bb2576ecbe",
+  "source_bytes": 22296421,
+  "page_count": 307,
+  "extracted_text_sha256": "65fd551b22136eedf925d50f134ce3095f715e0ea0ac389dfdab1b96d36a79a1",
+  "markdown": {
+    "path": "那种可能性早已料及-OCR.md",
+    "bytes": 433009,
+    "sha256": "0d9350bb608a6e01836f6c6998fda09edba11e7a17220bc7d1a5fabc7e25faa3"
+  },
+  "extraction": {
+    "command": "pdftotext -layout -enc UTF-8",
+    "version": "pdftotext version 25.03.0",
+    "pymupdf": "1.26.6",
+    "pillow": "13.0.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "image_scale": 2.5,
+    "jpeg_quality": 88
+  },
+  "ocr_empty_pages": [
+    7,
+    82
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "characters": 405,
+      "cjk_characters": 20,
+      "sha256": "f0f0e55ed4a81baea2833d9508ca95c5e0525f1cb78812cd5b9d42d354187fa4"
+    },
+    {
+      "page": 2,
+      "characters": 83,
+      "cjk_characters": 12,
+      "sha256": "43909995de4a98f412e2921d168f6c71fe8449575e39fbb85d26f63007eb400a"
+    },
+    {
+      "page": 3,
+      "characters": 99,
+      "cjk_characters": 15,
+      "sha256": "ca2e9f081be2d833fe8040f3488ba3f1b1bbfd758d9040562bfb9538a058ed4d"
+    },
+    {
+      "page": 4,
+      "characters": 8,
+      "cjk_characters": 6,
+      "sha256": "02bbbe7f4f8bcc6beab362951a3928eb8c2d0405bd4232ba55b937a0baba06f2"
+    },
+    {
+      "page": 5,
+      "characters": 3489,
+      "cjk_characters": 323,
+      "sha256": "3cd0345c6882d1f1e31c3e7b19cc118d7478a2ebca9ef40ce4906fbd02df3f52"
+    },
+    {
+      "page": 6,
+      "characters": 17,
+      "cjk_characters": 9,
+      "sha256": "71652f318728b2654f6fe790dee53f355f98abfad637d7bc4a5acc31115e4141"
+    },
+    {
+      "page": 7,
+      "characters": 0,
+      "cjk_characters": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "page": 8,
+      "characters": 362,
+      "cjk_characters": 268,
+      "sha256": "235acd4284633b9f2e2105d6a864f79979daec28c811c516ae587768e06a3d30"
+    },
+    {
+      "page": 9,
+      "characters": 639,
+      "cjk_characters": 428,
+      "sha256": "e0fbabba0961df9cbbde0f6371febbafc37a383636af3f04909e5d8bc9f72089"
+    },
+    {
+      "page": 10,
+      "characters": 551,
+      "cjk_characters": 373,
+      "sha256": "3ca0d3c7bf6ef660c6aeb5dfe1455929cae07d169c9b37cba7ccfe68a1ec1608"
+    },
+    {
+      "page": 11,
+      "characters": 627,
+      "cjk_characters": 422,
+      "sha256": "9eb09c8a2b09ddb8f2ca085f7a1a1133f49b8b17c2a984bd97d6a633e7e30014"
+    },
+    {
+      "page": 12,
+      "characters": 555,
+      "cjk_characters": 413,
+      "sha256": "dc537165c58071e029ad1d7ac60db8812de7ad0ea6c1e2db8b0b6ba5c4f73276"
+    },
+    {
+      "page": 13,
+      "characters": 527,
+      "cjk_characters": 381,
+      "sha256": "52de9934046697244cd9c743a59377dfd2c6bf66c9fbc2ce8bcbe67cd795dc3e"
+    },
+    {
+      "page": 14,
+      "characters": 525,
+      "cjk_characters": 397,
+      "sha256": "ccd10275242781b3cdea7093f1e7b4f4efe6061c1d7fd282db46c1792126ea0e"
+    },
+    {
+      "page": 15,
+      "characters": 585,
+      "cjk_characters": 426,
+      "sha256": "e5364e5778006626a019daf0c3edbab8c2d719ec3b19e8b07d525951ef460181"
+    },
+    {
+      "page": 16,
+      "characters": 554,
+      "cjk_characters": 412,
+      "sha256": "c26f20a76910fd255f62f53f07ee68b5e736ec956ede4262713544f9cfea637b"
+    },
+    {
+      "page": 17,
+      "characters": 545,
+      "cjk_characters": 394,
+      "sha256": "8adae93da5b07488756c5f75578fe6419d1bef3758db760f7003577e3323399b"
+    },
+    {
+      "page": 18,
+      "characters": 505,
+      "cjk_characters": 365,
+      "sha256": "063a0b113c880e3fbf233998fafa791b18d8fa2fbd92776c616a9d698cdc87ad"
+    },
+    {
+      "page": 19,
+      "characters": 574,
+      "cjk_characters": 396,
+      "sha256": "b1ce0acec2c0ef13b72b952aa85f284b335f923f7fd01d8ae96972bc786972df"
+    },
+    {
+      "page": 20,
+      "characters": 558,
+      "cjk_characters": 409,
+      "sha256": "3965542fa66ea97a2d13da6ae82ca67e9847fefcf6bc5dae247be028bf16935e"
+    },
+    {
+      "page": 21,
+      "characters": 529,
+      "cjk_characters": 370,
+      "sha256": "25c0fea3f673785031bdeddddf79a8372be4dc8718f2cbef4837f91d5da973b1"
+    },
+    {
+      "page": 22,
+      "characters": 546,
+      "cjk_characters": 394,
+      "sha256": "b9623675f96c1703ca277f35181cc2cda24735445f94a1cfd366513b0c56ce85"
+    },
+    {
+      "page": 23,
+      "characters": 527,
+      "cjk_characters": 357,
+      "sha256": "b37ced58d5ec745b44bf918b3b2553d4a662b769ec78ba1f398944c19b59d7f3"
+    },
+    {
+      "page": 24,
+      "characters": 493,
+      "cjk_characters": 360,
+      "sha256": "52f5f558c12bd7a35e6a043e38bf2720101d396b7e2b9722c38ae786e72b62ed"
+    },
+    {
+      "page": 25,
+      "characters": 563,
+      "cjk_characters": 392,
+      "sha256": "f33bc96b1a6754cb241fa7d4579bcf5f319a5cd5dd8aabe7cc5270c63a881dfc"
+    },
+    {
+      "page": 26,
+      "characters": 520,
+      "cjk_characters": 359,
+      "sha256": "2e443f5cf2bda0f8646f009b5279d22f848a8d4b6fb09ab13b6ebc1f635e81d1"
+    },
+    {
+      "page": 27,
+      "characters": 600,
+      "cjk_characters": 428,
+      "sha256": "567cc9d5bf4d1edfccd102fed184b1d4d8c78e505f46f68402e9c1daf0927243"
+    },
+    {
+      "page": 28,
+      "characters": 545,
+      "cjk_characters": 403,
+      "sha256": "cee37aea29019de6e71c5d5fa6d459de96ca29b9b10a0d0acdc84ea06b6de969"
+    },
+    {
+      "page": 29,
+      "characters": 560,
+      "cjk_characters": 431,
+      "sha256": "c1a95427d5d8b3385032b006042608f7ef1cdec3958f9c57c5807db97d0941bd"
+    },
+    {
+      "page": 30,
+      "characters": 630,
+      "cjk_characters": 523,
+      "sha256": "de80cccd07ad5267f819169a1cb51a55c6cc86b3887532b8b1e3ddb822f07788"
+    },
+    {
+      "page": 31,
+      "characters": 649,
+      "cjk_characters": 495,
+      "sha256": "58b07cc52aec3d7f97fac03f9475500f2a838822ea1bba03c1909fa4bb90af66"
+    },
+    {
+      "page": 32,
+      "characters": 606,
+      "cjk_characters": 489,
+      "sha256": "4b86e6798e06005cfa88d5b67affa7d0f08d594f7e9f3c988e9c2ba7a08eab2f"
+    },
+    {
+      "page": 33,
+      "characters": 561,
+      "cjk_characters": 391,
+      "sha256": "99b59fd12170c804955d278b172ba319b70beb56377150589968b87b617b458c"
+    },
+    {
+      "page": 34,
+      "characters": 601,
+      "cjk_characters": 476,
+      "sha256": "c54c2e4653e0ec7e0d202342ff896caa71de61d02b8e6434b935d3cece5d9b80"
+    },
+    {
+      "page": 35,
+      "characters": 505,
+      "cjk_characters": 328,
+      "sha256": "5e692e5ab1fd227d7a2bb723a501c92ef5179ffb66516a90cdadc7cf70b06977"
+    },
+    {
+      "page": 36,
+      "characters": 523,
+      "cjk_characters": 373,
+      "sha256": "59ac59ae69351629e0493b265ea3edf833ee811e6d30b0a827398c454c6640e4"
+    },
+    {
+      "page": 37,
+      "characters": 600,
+      "cjk_characters": 464,
+      "sha256": "2a0421740df20208a05a2a83163ea7bfa133c49e5ce28b91d8f4b7fa5e9fdabe"
+    },
+    {
+      "page": 38,
+      "characters": 516,
+      "cjk_characters": 393,
+      "sha256": "a679f183db8f890c0aea8534476bf60354378f1c9852217727ee8035a798fc4a"
+    },
+    {
+      "page": 39,
+      "characters": 517,
+      "cjk_characters": 384,
+      "sha256": "fe61f48c46bffd47dab54c6efaa1b27dadbfd6e9d50cc24da4497070700573bd"
+    },
+    {
+      "page": 40,
+      "characters": 509,
+      "cjk_characters": 368,
+      "sha256": "d79b35fa4be35c4992e1553976fdfef88d063fdba06b560207b8635d7b31bb66"
+    },
+    {
+      "page": 41,
+      "characters": 569,
+      "cjk_characters": 342,
+      "sha256": "bf789906b99cac4ac2dce24a5ab7ccd82ea3e8fde778ffb506a026596e1954da"
+    },
+    {
+      "page": 42,
+      "characters": 493,
+      "cjk_characters": 335,
+      "sha256": "2e919ddd48e4fc66e261abf5195092f41301a43de7b6a98c657746a7ca43e767"
+    },
+    {
+      "page": 43,
+      "characters": 461,
+      "cjk_characters": 292,
+      "sha256": "c6d525c484fcad40e38b8c4bbe29f4df716855ff86c42d3d5b11a7b4890e312c"
+    },
+    {
+      "page": 44,
+      "characters": 469,
+      "cjk_characters": 291,
+      "sha256": "d4b276900d70230d4983c5f56e34146561121e7265038d6c936e8fdced2a5717"
+    },
+    {
+      "page": 45,
+      "characters": 579,
+      "cjk_characters": 430,
+      "sha256": "ce49da3a4d6f63dbf89ca50b48b746d68491a3de55c1e4f9aab1be5efe38ce5b"
+    },
+    {
+      "page": 46,
+      "characters": 562,
+      "cjk_characters": 432,
+      "sha256": "9663d973b11001589aeae62a429b5bcb1e5f2f449a63145aa51c5265a9288647"
+    },
+    {
+      "page": 47,
+      "characters": 597,
+      "cjk_characters": 445,
+      "sha256": "1c70b1ee7a00598fd172c312a273dc7b52a70d3600a5040aa4a675284cd6f472"
+    },
+    {
+      "page": 48,
+      "characters": 546,
+      "cjk_characters": 430,
+      "sha256": "9bcb3692cc5f1b4d204d5a4242c5f652ef234f5acf1c2aabf8d24ff6716dd0ea"
+    },
+    {
+      "page": 49,
+      "characters": 552,
+      "cjk_characters": 352,
+      "sha256": "8461a3add0fa1f27bd3b70f53b5d22834432eb6e06adeb786735abc877823f8d"
+    },
+    {
+      "page": 50,
+      "characters": 551,
+      "cjk_characters": 429,
+      "sha256": "9f2269fef766169cfd1cf9528c13c9f0fffc12aefe8789a20fdb46b870b64f91"
+    },
+    {
+      "page": 51,
+      "characters": 545,
+      "cjk_characters": 379,
+      "sha256": "4a59d5ac445381bca1c978f91fe07a7d35d89f5b846fb1770594d1ebb2df9116"
+    },
+    {
+      "page": 52,
+      "characters": 498,
+      "cjk_characters": 377,
+      "sha256": "22904802455501eb150c78240dc162820854cc035c090d1a12a0e27bb789a383"
+    },
+    {
+      "page": 53,
+      "characters": 572,
+      "cjk_characters": 391,
+      "sha256": "3662f1e0b88548bfaf2c9c81fc3342016e69aec2ad6c92352463099bf51218da"
+    },
+    {
+      "page": 54,
+      "characters": 521,
+      "cjk_characters": 374,
+      "sha256": "c1310e0d7e634e0ac5b09c7ef3b1df2a500aeabeaa00d54aaa621801e5bd9a97"
+    },
+    {
+      "page": 55,
+      "characters": 659,
+      "cjk_characters": 510,
+      "sha256": "5f663b231d078950aa1635d44058e53c009437fe25aa325b71c9155ad8782809"
+    },
+    {
+      "page": 56,
+      "characters": 541,
+      "cjk_characters": 355,
+      "sha256": "1bc5a87a12ae7f01bb78b6f795be594e4bde534fef31a9de2faf09ffb7a62d90"
+    },
+    {
+      "page": 57,
+      "characters": 560,
+      "cjk_characters": 388,
+      "sha256": "c1256d6cabb604b1195dd545cd84a44f3f79451989e0ad55dc224fbc60547cf6"
+    },
+    {
+      "page": 58,
+      "characters": 520,
+      "cjk_characters": 385,
+      "sha256": "fab16d4bc3b09a9d1a7e2be6b321f3ffb2e27ce5b0f7a4ffac19540aff983b9f"
+    },
+    {
+      "page": 59,
+      "characters": 541,
+      "cjk_characters": 350,
+      "sha256": "2646e1219abf910e5ab29be9cd9bca617c4c114d5ffd03e571115698cfa85b16"
+    },
+    {
+      "page": 60,
+      "characters": 487,
+      "cjk_characters": 322,
+      "sha256": "c3e361fdcec436b0d3d1b8155eae7ea4930a0040b29f26036f0ba29862f74179"
+    },
+    {
+      "page": 61,
+      "characters": 607,
+      "cjk_characters": 369,
+      "sha256": "4acd3c28e30d6f6645ef977ffbf38c91b14b19ceaa1f8a0554d7a27527f481e0"
+    },
+    {
+      "page": 62,
+      "characters": 480,
+      "cjk_characters": 322,
+      "sha256": "d9f67a19db3bb2c661cd64e1d067512f46193a2c2019e13a6b4334fde38371af"
+    },
+    {
+      "page": 63,
+      "characters": 493,
+      "cjk_characters": 310,
+      "sha256": "726db1ea661470c110cc5cf272d32290a8e3877a598fe059907da52a1f414ab0"
+    },
+    {
+      "page": 64,
+      "characters": 551,
+      "cjk_characters": 448,
+      "sha256": "e309b97c009561cf5346736ff680190eb16f0f7df365ea8cbb54ec39a1029e3d"
+    },
+    {
+      "page": 65,
+      "characters": 615,
+      "cjk_characters": 471,
+      "sha256": "e6b4d7107e61357d1544d1a3cf51040951fea3630b2a21fa8dc879c1a9710900"
+    },
+    {
+      "page": 66,
+      "characters": 385,
+      "cjk_characters": 284,
+      "sha256": "7b2dcfd104a91e1999ec59ef126f9a6192cc7eaaec93d93bd2541be638106452"
+    },
+    {
+      "page": 67,
+      "characters": 515,
+      "cjk_characters": 352,
+      "sha256": "63cf0047b8a9971182b8ea363b3d02e94a7327dcea9bb9033e879caa5566528b"
+    },
+    {
+      "page": 68,
+      "characters": 579,
+      "cjk_characters": 410,
+      "sha256": "91ad73fb6adbefd11b827fd07572f847c00a993385a92edcb23e163826a8ec5e"
+    },
+    {
+      "page": 69,
+      "characters": 566,
+      "cjk_characters": 407,
+      "sha256": "b79d9e1a1aea31f3d5fcd653b5cebc7e95788abd01c92d032abee4fe5ce91612"
+    },
+    {
+      "page": 70,
+      "characters": 569,
+      "cjk_characters": 430,
+      "sha256": "b6dcce708b4fb4982bf903820c8b17266c51b3f2933ae80f8746b95c0109f858"
+    },
+    {
+      "page": 71,
+      "characters": 591,
+      "cjk_characters": 429,
+      "sha256": "b65ce643fc83dd2ca69953d2b3934fc42fe2aaa0573ff0d05607f8af4da21926"
+    },
+    {
+      "page": 72,
+      "characters": 470,
+      "cjk_characters": 337,
+      "sha256": "3311ba91286967b39c8582b528a017a572b39db32d20c0d828de565f35cd4fb2"
+    },
+    {
+      "page": 73,
+      "characters": 573,
+      "cjk_characters": 400,
+      "sha256": "cc93265b20be7617fec8c6eff62684fc53a9b8ff3a8e56245657e7b9263233c7"
+    },
+    {
+      "page": 74,
+      "characters": 585,
+      "cjk_characters": 445,
+      "sha256": "76e66a06e92253aa354d09d4674dff2b40263da3d1ca1a94fbba6881d7c9b2f0"
+    },
+    {
+      "page": 75,
+      "characters": 602,
+      "cjk_characters": 444,
+      "sha256": "51199409db6d5c54696ee9e1f1ef662b6720e6584e174aadea1b6e1d8230cbc3"
+    },
+    {
+      "page": 76,
+      "characters": 541,
+      "cjk_characters": 414,
+      "sha256": "b96110cd8b1650e9b2f7466c4572f6d6eb5f40a006e8aa347bdbea5f0685cd9a"
+    },
+    {
+      "page": 77,
+      "characters": 527,
+      "cjk_characters": 357,
+      "sha256": "f5e8bde880d372528c59bdf751b89e4d13651073d1bf1c51002c6c4987909722"
+    },
+    {
+      "page": 78,
+      "characters": 520,
+      "cjk_characters": 391,
+      "sha256": "dc50309f7ec264d929453548992bb9de4b14db80856bff693b3091276b9483b3"
+    },
+    {
+      "page": 79,
+      "characters": 551,
+      "cjk_characters": 366,
+      "sha256": "d8bcce280721a17134c6c34f72ba55bbade99c4dd0de0e43ec141077138a3dad"
+    },
+    {
+      "page": 80,
+      "characters": 322,
+      "cjk_characters": 247,
+      "sha256": "b9d5a9be7bf1b47118c61c24b283d82b7ca65790ef0a6be1970edf0dc4ad118e"
+    },
+    {
+      "page": 81,
+      "characters": 152,
+      "cjk_characters": 51,
+      "sha256": "ebe24e4ad0cd67cfd391e5b432bd60a06b72c8dc7508b1b430cb39e317767f6a"
+    },
+    {
+      "page": 82,
+      "characters": 0,
+      "cjk_characters": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "page": 83,
+      "characters": 412,
+      "cjk_characters": 331,
+      "sha256": "c46dae533942b2c8d60de1d3b5183477f32274e9935a945e976f22210bb3bf68"
+    },
+    {
+      "page": 84,
+      "characters": 582,
+      "cjk_characters": 424,
+      "sha256": "ffbb0aa6aa7c93c8ad18ac53ce62002c7696d6451bd7050663a94f851923fcab"
+    },
+    {
+      "page": 85,
+      "characters": 530,
+      "cjk_characters": 399,
+      "sha256": "318e5bbb1ad504782c28aa89f5969751327959be64111577c9ea1f089f0e0c28"
+    },
+    {
+      "page": 86,
+      "characters": 582,
+      "cjk_characters": 411,
+      "sha256": "b1e1f1e28062e557132170de0e696bb5aafa57de21b514f1739a5f8001e36c63"
+    },
+    {
+      "page": 87,
+      "characters": 518,
+      "cjk_characters": 355,
+      "sha256": "5dc6f343b47a0dadcd9815253ef7356860fd80611d84d27981749825d7f0608f"
+    },
+    {
+      "page": 88,
+      "characters": 606,
+      "cjk_characters": 428,
+      "sha256": "f633db4cd70384bf5ac98073fa6926126ee043cc170ae015753d2a9b27167ba0"
+    },
+    {
+      "page": 89,
+      "characters": 555,
+      "cjk_characters": 420,
+      "sha256": "89388edfa282692541276103e8a914e78b9b2057378abc3915c8665616f1f84a"
+    },
+    {
+      "page": 90,
+      "characters": 599,
+      "cjk_characters": 441,
+      "sha256": "0f70524acaebe3a4e5a37420f1b7642d4264e8e5f86ff1972a50c576cbdeb1c3"
+    },
+    {
+      "page": 91,
+      "characters": 518,
+      "cjk_characters": 370,
+      "sha256": "224be9efc464e0c4abd4fe3bf027064fab6790c5870a2b10ce279aba954bbd05"
+    },
+    {
+      "page": 92,
+      "characters": 604,
+      "cjk_characters": 453,
+      "sha256": "f89ebf8b85517a58d1481b859c5eeb70edc36cd5f244290b23cc169dc5d995b3"
+    },
+    {
+      "page": 93,
+      "characters": 579,
+      "cjk_characters": 391,
+      "sha256": "8adb59566a9982fe4e489cc03875013c8e2d6afdc9fe2a77d858953a1b21703a"
+    },
+    {
+      "page": 94,
+      "characters": 620,
+      "cjk_characters": 435,
+      "sha256": "12cf3e74672e3e90432dbaae4405c485ed0f4d29c866f7ba987dd52c34c6bfb3"
+    },
+    {
+      "page": 95,
+      "characters": 538,
+      "cjk_characters": 352,
+      "sha256": "0805aaa5575a890180b239ff6e4e8e3cc2a9686ce6f267aa9a17e884148c94a0"
+    },
+    {
+      "page": 96,
+      "characters": 563,
+      "cjk_characters": 388,
+      "sha256": "d547dc3d33ef17ad9197123ae4f9cafd27ece38088e06a4c1e0e4b1ea1d0aecb"
+    },
+    {
+      "page": 97,
+      "characters": 589,
+      "cjk_characters": 433,
+      "sha256": "cec652a6b80b9b0deeab530e905d0a980a122873dc5e73d187f08cf2fd0f3d3a"
+    },
+    {
+      "page": 98,
+      "characters": 571,
+      "cjk_characters": 402,
+      "sha256": "06aac671b56a89610687876d5b90e1a92491384af31a3ecf536a171b12722fca"
+    },
+    {
+      "page": 99,
+      "characters": 587,
+      "cjk_characters": 454,
+      "sha256": "206a9e6767571fdc94527afe2dac28d90611a7d95b3898b30bd37679f5f9b304"
+    },
+    {
+      "page": 100,
+      "characters": 585,
+      "cjk_characters": 429,
+      "sha256": "759d5330fc6c9f3919a0d65a3062cca64f43c538a7681a82cd24842026f1a173"
+    },
+    {
+      "page": 101,
+      "characters": 532,
+      "cjk_characters": 412,
+      "sha256": "a1dcec1829b33a8bf4dcd3915243b929dfd9ec337cb9323382d18b5e2d878c3f"
+    },
+    {
+      "page": 102,
+      "characters": 607,
+      "cjk_characters": 446,
+      "sha256": "89409c51e028bf8f4d0850518a45d9698107167f9a8318d33422011cf2428240"
+    },
+    {
+      "page": 103,
+      "characters": 561,
+      "cjk_characters": 430,
+      "sha256": "0b17796d86cd05790d818d3af48f0b9eb5b5afe39a4a4e0bb6f38186655970b3"
+    },
+    {
+      "page": 104,
+      "characters": 418,
+      "cjk_characters": 264,
+      "sha256": "34e22254776da536c555d59d1ae2b3d6a697da4bc31cb60bc31fcc9d299b806d"
+    },
+    {
+      "page": 105,
+      "characters": 569,
+      "cjk_characters": 443,
+      "sha256": "555e49bd235b8dbf8ea04dbf50e1387067b948286e2071ac8e43b0c6d3e7e353"
+    },
+    {
+      "page": 106,
+      "characters": 482,
+      "cjk_characters": 352,
+      "sha256": "3abf63b8be585129636755a3d4d23d4c7baefff5bd31cc31e3c4271d4c8f24d7"
+    },
+    {
+      "page": 107,
+      "characters": 529,
+      "cjk_characters": 394,
+      "sha256": "4cc559495547cac58ae4364204cdf135e07f6a4bd01f65827ef0f5499e0d733f"
+    },
+    {
+      "page": 108,
+      "characters": 559,
+      "cjk_characters": 390,
+      "sha256": "9c79c91b86a63b37cbc845a867b5c8b533ceb5dcc8a9b1df0a8d8d9958ca6792"
+    },
+    {
+      "page": 109,
+      "characters": 561,
+      "cjk_characters": 425,
+      "sha256": "530b9fb97d4d8f68d73abfff68fea08addaaf3b5bc34d86e39259a3b4bf2cc15"
+    },
+    {
+      "page": 110,
+      "characters": 561,
+      "cjk_characters": 415,
+      "sha256": "33b0af669baccbf4159ff1b44863199396cf21ee25c4e8339fce89088a54bc03"
+    },
+    {
+      "page": 111,
+      "characters": 540,
+      "cjk_characters": 398,
+      "sha256": "958a8a67e1c3ff8265046a982e08f7ae1299699d42199e3e7ad8b0fa6862034f"
+    },
+    {
+      "page": 112,
+      "characters": 570,
+      "cjk_characters": 382,
+      "sha256": "eb42a7842e2ae7127d161348066711de9a7a6f57a875933b58884144aeba50c7"
+    },
+    {
+      "page": 113,
+      "characters": 570,
+      "cjk_characters": 451,
+      "sha256": "a06bff8f116bd35aea460968e59245a9412866fba7ef2b2653ba0aadd9d62bd6"
+    },
+    {
+      "page": 114,
+      "characters": 608,
+      "cjk_characters": 467,
+      "sha256": "01004277dedc87c9e6d15265166ec043a1def1f02dfeed39e1328abd5f2d8189"
+    },
+    {
+      "page": 115,
+      "characters": 547,
+      "cjk_characters": 410,
+      "sha256": "83107a579cb399724f0afe89526624bb660e53336ee07b0a1e958302432badf7"
+    },
+    {
+      "page": 116,
+      "characters": 589,
+      "cjk_characters": 422,
+      "sha256": "42a3040c013fab51decdbabee8d366ec8971f2f2433aeeffbae98d51db62853c"
+    },
+    {
+      "page": 117,
+      "characters": 552,
+      "cjk_characters": 407,
+      "sha256": "9d72393d9ce7b674b83b1e6d94aac138d74550329ef2405747edcd7582525df6"
+    },
+    {
+      "page": 118,
+      "characters": 562,
+      "cjk_characters": 417,
+      "sha256": "87a276bbeae34ab984b6e12f55f43b17ede790b8b7d33385ed3036a8ad6f82ec"
+    },
+    {
+      "page": 119,
+      "characters": 507,
+      "cjk_characters": 372,
+      "sha256": "52bde0421037b05e76499f096463ca7e86cb77f130b680eeccd8486c3ba62cc0"
+    },
+    {
+      "page": 120,
+      "characters": 526,
+      "cjk_characters": 349,
+      "sha256": "41c312a4ee3bb01c98dd154427e518ea0ba9eaeb5ad6fd7ba19d0a38fdb5df22"
+    },
+    {
+      "page": 121,
+      "characters": 513,
+      "cjk_characters": 372,
+      "sha256": "8e2d71e8165e0ce4428de3499d5ecbbf19c06c567e0f5fa68d094899e5e12d4c"
+    },
+    {
+      "page": 122,
+      "characters": 499,
+      "cjk_characters": 337,
+      "sha256": "d3856f85068d742b48de844d897cc20054010961107c360436f1dd38c1ea3694"
+    },
+    {
+      "page": 123,
+      "characters": 524,
+      "cjk_characters": 387,
+      "sha256": "010ed66c380cff4c589d9eca09aa8e4a7d9fffedf2e10b3f85129839cf5af76b"
+    },
+    {
+      "page": 124,
+      "characters": 647,
+      "cjk_characters": 501,
+      "sha256": "ca7906c5104f41c4570a78b6e82d278b3cab81579a93d723deb39ec63f0ccf82"
+    },
+    {
+      "page": 125,
+      "characters": 436,
+      "cjk_characters": 302,
+      "sha256": "67647e43634f2b1577839c45aeb0ce092dc08f011dd0566c0bdec3d1c145689e"
+    },
+    {
+      "page": 126,
+      "characters": 595,
+      "cjk_characters": 446,
+      "sha256": "2491068e36eb96de2f9e0c4e09c2573f1e5df18664f0ef4c7d63fc84a510083a"
+    },
+    {
+      "page": 127,
+      "characters": 549,
+      "cjk_characters": 413,
+      "sha256": "02fd16ebac021c3ecf6d5e861c7c8cd160f4d63efafb32e8af5977937bafa731"
+    },
+    {
+      "page": 128,
+      "characters": 474,
+      "cjk_characters": 321,
+      "sha256": "fb42770acf6267b03e0de7f9d2ce7c2d474563f126e07b4e79b7f4e065a6ad04"
+    },
+    {
+      "page": 129,
+      "characters": 536,
+      "cjk_characters": 384,
+      "sha256": "72cbff35749f411b9b47aa7597f91da2013b96827d57635cecdcecd35902de6a"
+    },
+    {
+      "page": 130,
+      "characters": 557,
+      "cjk_characters": 365,
+      "sha256": "41b8e7cc23a23c1d030ed7e056914f2f93ae60c4d307c999e795960d96d9ea47"
+    },
+    {
+      "page": 131,
+      "characters": 500,
+      "cjk_characters": 349,
+      "sha256": "696cb0d8733cc3991aabe9a8b206aeb4501e0c9b35306769e28b00da46b65f63"
+    },
+    {
+      "page": 132,
+      "characters": 624,
+      "cjk_characters": 436,
+      "sha256": "4b0ad6ffb652375facd4409879675a913a4ecd5f157c343bc105baef0d180108"
+    },
+    {
+      "page": 133,
+      "characters": 562,
+      "cjk_characters": 422,
+      "sha256": "fd2f544e7c4d6013fb483ed6da0a7f17d971fdb427131a21ab73789031473f64"
+    },
+    {
+      "page": 134,
+      "characters": 485,
+      "cjk_characters": 330,
+      "sha256": "028aada28b4ae158aeedf504a99b14810f65481525cea3e2f34fec64bdafcfa9"
+    },
+    {
+      "page": 135,
+      "characters": 235,
+      "cjk_characters": 131,
+      "sha256": "59c261157388ab08c055e061a9e92df35a5a11a86ae4051ee59e0c46bc107317"
+    },
+    {
+      "page": 136,
+      "characters": 7,
+      "cjk_characters": 6,
+      "sha256": "d799030277cb77b95a21342ba988c51cda97eeae46c49f65f1d946b4e5dc7960"
+    },
+    {
+      "page": 137,
+      "characters": 382,
+      "cjk_characters": 300,
+      "sha256": "78d77767c0fac938239ef37df237a0046f7ee914bbd9fedb8dc81ed77b69da50"
+    },
+    {
+      "page": 138,
+      "characters": 568,
+      "cjk_characters": 412,
+      "sha256": "be3b5f6d79ee173f4d51484dc112c7ca7549974f1fb7f13987d73e5d092791e7"
+    },
+    {
+      "page": 139,
+      "characters": 519,
+      "cjk_characters": 393,
+      "sha256": "52845dbaad6fcbf6c39d65e17e8d6cb17e53b57b358ec396932281fddd57540a"
+    },
+    {
+      "page": 140,
+      "characters": 555,
+      "cjk_characters": 375,
+      "sha256": "1f09152935b419438d5a00686e3f7fa96425fbc89c5d8fe53e231a0b76a79146"
+    },
+    {
+      "page": 141,
+      "characters": 494,
+      "cjk_characters": 375,
+      "sha256": "6a91b585a600ddc9c5c447b3b4ec63b3bd4372c5183f4e80410633bc295f7f6e"
+    },
+    {
+      "page": 142,
+      "characters": 532,
+      "cjk_characters": 380,
+      "sha256": "72e4485c017fbf1f645b1764d084e26c04a294b1e6ccc05aef116cea7b85393b"
+    },
+    {
+      "page": 143,
+      "characters": 550,
+      "cjk_characters": 418,
+      "sha256": "1d32927d21338f6fc2b7090571ffdf2fd0a743e798415e4ac5cfe10863748796"
+    },
+    {
+      "page": 144,
+      "characters": 562,
+      "cjk_characters": 395,
+      "sha256": "53915a967210db83136de6aa468e5880a91b7aeb09d43cabf125993b46a30b8f"
+    },
+    {
+      "page": 145,
+      "characters": 536,
+      "cjk_characters": 426,
+      "sha256": "62e29e5c9dd949cc32fc2eda78964b3a759600f93aa1f653f7c5be83960f0187"
+    },
+    {
+      "page": 146,
+      "characters": 580,
+      "cjk_characters": 419,
+      "sha256": "f00edfba52a64714812a095c95d475394ff4576229ac1c32000d66dca3cf5ba9"
+    },
+    {
+      "page": 147,
+      "characters": 480,
+      "cjk_characters": 316,
+      "sha256": "386aa8c230fd9364f818d190c2a87cecbca0923546c44947872818e9f243440c"
+    },
+    {
+      "page": 148,
+      "characters": 539,
+      "cjk_characters": 384,
+      "sha256": "56a7be8a07be343e667d7ed31afbdb5f11f5d54e9eaf608815c140d26043b12b"
+    },
+    {
+      "page": 149,
+      "characters": 533,
+      "cjk_characters": 366,
+      "sha256": "74df2386b21a62d1098dfee108c47b21a0c73fb12f6f992131d1a0d0ee13fb5b"
+    },
+    {
+      "page": 150,
+      "characters": 577,
+      "cjk_characters": 403,
+      "sha256": "e60495b9802678e0ac7be38fbdf6133a475270a77bf8eaa4ecadaef656d12278"
+    },
+    {
+      "page": 151,
+      "characters": 524,
+      "cjk_characters": 395,
+      "sha256": "14a021510491addaff10f5bbfb479ad2a23dd798541fe892b40b8aca4369faa7"
+    },
+    {
+      "page": 152,
+      "characters": 569,
+      "cjk_characters": 407,
+      "sha256": "2d0dffcad64029bb34fcf807ea7b1afedde96e5c2b67800e4ea459c38452d355"
+    },
+    {
+      "page": 153,
+      "characters": 520,
+      "cjk_characters": 410,
+      "sha256": "27344ff3fb7371418788616bac1d0bc460fcf2061cf379669c67b5ea0dd80e62"
+    },
+    {
+      "page": 154,
+      "characters": 541,
+      "cjk_characters": 385,
+      "sha256": "b171e33e3fe2ad09f6753a2c1458e6f30db6f0dadcba66b0881660d9109b441f"
+    },
+    {
+      "page": 155,
+      "characters": 484,
+      "cjk_characters": 357,
+      "sha256": "30105b370a2742c8f7726c392a2928b8706c83b45d2d56d868f591675c37d5e3"
+    },
+    {
+      "page": 156,
+      "characters": 586,
+      "cjk_characters": 427,
+      "sha256": "85196ef46012c59a41bd4b58a0ac9338f56707f6bde8979065855212c3743e79"
+    },
+    {
+      "page": 157,
+      "characters": 494,
+      "cjk_characters": 354,
+      "sha256": "dda9211ab5a3e5bbad515addc28f65ee7a09cc50e431252d3a4dd296b99a683d"
+    },
+    {
+      "page": 158,
+      "characters": 616,
+      "cjk_characters": 466,
+      "sha256": "8677755f47e2d9807076b8f4fe2bb08801fafa0df55786dba25eaa4af09064d3"
+    },
+    {
+      "page": 159,
+      "characters": 527,
+      "cjk_characters": 356,
+      "sha256": "3217eab37d580a1c14fb9dd82009b8f6851f5cac6c3a4b909d0402b8cc9a5b1c"
+    },
+    {
+      "page": 160,
+      "characters": 551,
+      "cjk_characters": 385,
+      "sha256": "16cf15c110392bdb70a6c00bfb78a3be92407bbb4d814e422523cd9f707d9a7f"
+    },
+    {
+      "page": 161,
+      "characters": 555,
+      "cjk_characters": 419,
+      "sha256": "3e5d84971eab2f314f73aa56f53f944fcb0126dfc1223b4781f86c2dd155254a"
+    },
+    {
+      "page": 162,
+      "characters": 532,
+      "cjk_characters": 371,
+      "sha256": "d5e91a2dc7b2b9500658cd8c4ec5a7a24e9840dccd0c1db0af3325012b0c1b42"
+    },
+    {
+      "page": 163,
+      "characters": 505,
+      "cjk_characters": 340,
+      "sha256": "fa45110abe7cc0ad53a49261f02d65521346610a1e954023e3a11e8384412dcb"
+    },
+    {
+      "page": 164,
+      "characters": 560,
+      "cjk_characters": 385,
+      "sha256": "400f79a50c9ebb2d49a93169e22296ad30f8e8fd040fe848ed850bed036ae757"
+    },
+    {
+      "page": 165,
+      "characters": 545,
+      "cjk_characters": 406,
+      "sha256": "413f30276eea301a27f591d5afd69b24b26f82f60df955247ba37634ba45f308"
+    },
+    {
+      "page": 166,
+      "characters": 592,
+      "cjk_characters": 410,
+      "sha256": "14fb6035d2aa3f39cef1a1eaeae2d7b39b5d30b0b423c1218b1933514f7779ae"
+    },
+    {
+      "page": 167,
+      "characters": 526,
+      "cjk_characters": 396,
+      "sha256": "03eab495864fd4e9ce51cb78b4d462c1e6c5dc663fe202a0e223f487b533a74b"
+    },
+    {
+      "page": 168,
+      "characters": 544,
+      "cjk_characters": 389,
+      "sha256": "ec6f1b88fa740d8b3df429d2743c6a09f2a9def2a020a75ebf97ffb882570b26"
+    },
+    {
+      "page": 169,
+      "characters": 574,
+      "cjk_characters": 459,
+      "sha256": "e35c224f0b1eb77d61235629bd56283d09f7f75f9ad4a478d190473340ca9d97"
+    },
+    {
+      "page": 170,
+      "characters": 657,
+      "cjk_characters": 525,
+      "sha256": "ceafcb710eea9cbcc04343de673610c9a5a172a35894487fdb9f56893d9cca20"
+    },
+    {
+      "page": 171,
+      "characters": 585,
+      "cjk_characters": 461,
+      "sha256": "917356eece1a4a24b202870619fed78d2bf99a052df3f43b09d411199bf32c0d"
+    },
+    {
+      "page": 172,
+      "characters": 594,
+      "cjk_characters": 449,
+      "sha256": "b884f368aa81e84640940f91899ab56ab4a4571cd9a8cdfbff2b865a8c7e33ef"
+    },
+    {
+      "page": 173,
+      "characters": 498,
+      "cjk_characters": 339,
+      "sha256": "821ab200426be709e6c8b3233d57f62105936fa5b29da1756665e17dc058481e"
+    },
+    {
+      "page": 174,
+      "characters": 550,
+      "cjk_characters": 371,
+      "sha256": "a3456045f483642f90f587d40b7bf0f3278ccabd99b6c5cdf068ca3cf3971ccf"
+    },
+    {
+      "page": 175,
+      "characters": 518,
+      "cjk_characters": 387,
+      "sha256": "9b0734eac210831be3470551669e564b0504d87383e89b359be92ec9c0dfa519"
+    },
+    {
+      "page": 176,
+      "characters": 589,
+      "cjk_characters": 406,
+      "sha256": "661bc202c32a9cab4c861dbef482f81c05eb1365c4d319bd478991df1f5cb10f"
+    },
+    {
+      "page": 177,
+      "characters": 540,
+      "cjk_characters": 406,
+      "sha256": "23c1cd1ce4dda9e242921ae235e34650c9c84f6fe8b1ca9e1ccb72f2ef511945"
+    },
+    {
+      "page": 178,
+      "characters": 565,
+      "cjk_characters": 406,
+      "sha256": "be9979026524cb87af07b5f5e214df8938a6a835ae50ddbedb6b9de3af5a56c6"
+    },
+    {
+      "page": 179,
+      "characters": 540,
+      "cjk_characters": 385,
+      "sha256": "2bf0050205b8c9611093bccd3315e5837e55b964b836bc7e5dfa111e7bcd3f0a"
+    },
+    {
+      "page": 180,
+      "characters": 601,
+      "cjk_characters": 435,
+      "sha256": "569045f5cbeca70b2bb7f4f47c09fe9e012c2b26513f8455c571e0378c42de7b"
+    },
+    {
+      "page": 181,
+      "characters": 510,
+      "cjk_characters": 358,
+      "sha256": "aa5739183399d2a63c9e8e4d2bbadcfc67530058179631d717f919aba797dd04"
+    },
+    {
+      "page": 182,
+      "characters": 592,
+      "cjk_characters": 411,
+      "sha256": "6d6217ae5c5e50b0f4e3f0017c2e895c35d72cdc40056364a29f45ce3ea630f9"
+    },
+    {
+      "page": 183,
+      "characters": 530,
+      "cjk_characters": 390,
+      "sha256": "5e79e104f86e4b6f811cb57136ddc5146386d8bdec70bc78904defbe23574327"
+    },
+    {
+      "page": 184,
+      "characters": 578,
+      "cjk_characters": 417,
+      "sha256": "28de131e247063ed0b76fb66ab8cc697e9daa1ac22f541b8ef53754f5e4d1800"
+    },
+    {
+      "page": 185,
+      "characters": 526,
+      "cjk_characters": 393,
+      "sha256": "6e86c8b805c660d057e585010bc7f67ff2244c5683d393735b62ad971aa28e41"
+    },
+    {
+      "page": 186,
+      "characters": 580,
+      "cjk_characters": 408,
+      "sha256": "5072de25a292d3d8764ae7e152cec157ded5167c709e0558b91011890b6b1a29"
+    },
+    {
+      "page": 187,
+      "characters": 524,
+      "cjk_characters": 382,
+      "sha256": "837dab4bee8f3e3ee785403eddcb9a19017f9f045a870dc3ea5bb0c3c71e69e8"
+    },
+    {
+      "page": 188,
+      "characters": 523,
+      "cjk_characters": 342,
+      "sha256": "faf3d54a25bf52aae0cdd9695e320fb99e960e9fc5232416b9e9e4f6d890883a"
+    },
+    {
+      "page": 189,
+      "characters": 547,
+      "cjk_characters": 417,
+      "sha256": "e9834d76ccfe5919674dcaa81532c69ad12a94410339304c772af91b27ed5913"
+    },
+    {
+      "page": 190,
+      "characters": 544,
+      "cjk_characters": 399,
+      "sha256": "5f62a2130eef1e4d200a96d96e1f4688ca0a6bcd4eee66c2c67ba379ce52e145"
+    },
+    {
+      "page": 191,
+      "characters": 438,
+      "cjk_characters": 296,
+      "sha256": "c853d43a680e763535c46f2e447a7cb17421b3f3584ab0bed2bdcd4fc14ff83b"
+    },
+    {
+      "page": 192,
+      "characters": 601,
+      "cjk_characters": 453,
+      "sha256": "ddf12c556267c6a2c5a111b1f77082fe52f102c98dab31b0331b310ea5bb2b29"
+    },
+    {
+      "page": 193,
+      "characters": 17,
+      "cjk_characters": 9,
+      "sha256": "71652f318728b2654f6fe790dee53f355f98abfad637d7bc4a5acc31115e4141"
+    },
+    {
+      "page": 194,
+      "characters": 10,
+      "cjk_characters": 9,
+      "sha256": "1442e2c51fde1a672b28914de58eca4ba9b9f102f15c943e9c4c5843e3da2946"
+    },
+    {
+      "page": 195,
+      "characters": 382,
+      "cjk_characters": 297,
+      "sha256": "fae8b93da96d8ddb211f62ad9ec35f4e8052d0181ecaaee5913910cf991d649e"
+    },
+    {
+      "page": 196,
+      "characters": 573,
+      "cjk_characters": 387,
+      "sha256": "e6867e2c6bd7b4ee240f6cbb203226756c924b6caa82f045ed4b32da569f86df"
+    },
+    {
+      "page": 197,
+      "characters": 552,
+      "cjk_characters": 413,
+      "sha256": "96f8549ca062ad677888e9a81370fc67b2c04089aadafcdfcdd7c5509649babe"
+    },
+    {
+      "page": 198,
+      "characters": 615,
+      "cjk_characters": 405,
+      "sha256": "31c47c3b97c251e2d182892a8fdf30b83fb1e52a7d8964ae4317f2af27c7b585"
+    },
+    {
+      "page": 199,
+      "characters": 500,
+      "cjk_characters": 369,
+      "sha256": "92596a25586e18895526b2e22ad2c69e0f03768dea6e1c05892e6ae2b2811fbe"
+    },
+    {
+      "page": 200,
+      "characters": 569,
+      "cjk_characters": 381,
+      "sha256": "7dad0fabec93545434034e5fb3f05ea94096a532a647bd2118ce65366e73652e"
+    },
+    {
+      "page": 201,
+      "characters": 505,
+      "cjk_characters": 396,
+      "sha256": "0dcff3d27c70fb17f64521858b3fc0218513c16e3b19b2a7e7d7bfa3db62113b"
+    },
+    {
+      "page": 202,
+      "characters": 529,
+      "cjk_characters": 364,
+      "sha256": "e3e6636dbb72e1cc68b0b0a3bfa7a9fae62d5bcca28a04df20c61c3c962b8942"
+    },
+    {
+      "page": 203,
+      "characters": 637,
+      "cjk_characters": 515,
+      "sha256": "1bf4232b01fe73d878f711cbe77e34167634e92aa649548ab755ba8a33d0a6a4"
+    },
+    {
+      "page": 204,
+      "characters": 518,
+      "cjk_characters": 369,
+      "sha256": "c79618b0389dccc930aefb492be413d56d5bab4ed9d0a52d7daa71f61b624b7e"
+    },
+    {
+      "page": 205,
+      "characters": 499,
+      "cjk_characters": 362,
+      "sha256": "e966a67c06a7a64760205e91f9864616543c9f51bdbbe99211cc2fc5e4da6411"
+    },
+    {
+      "page": 206,
+      "characters": 586,
+      "cjk_characters": 374,
+      "sha256": "32cdae88ac6b118c4ea2f908300da288718293f9fbb9549a90d3d069db7b93d9"
+    },
+    {
+      "page": 207,
+      "characters": 461,
+      "cjk_characters": 310,
+      "sha256": "e0ad51339dcaa166eb1ec3550651b7db3dfd7ed750e821b710e2f2ca0ee3b2c9"
+    },
+    {
+      "page": 208,
+      "characters": 514,
+      "cjk_characters": 329,
+      "sha256": "8fcbba5e1cff9b3be145a1672f0a14386738202aaaf4b1edbdb97c0c9b29970a"
+    },
+    {
+      "page": 209,
+      "characters": 564,
+      "cjk_characters": 452,
+      "sha256": "e46875770a4250c12f5d77831b58ee8fe1165fe449c8daaf7d26cde8808737c9"
+    },
+    {
+      "page": 210,
+      "characters": 501,
+      "cjk_characters": 365,
+      "sha256": "478cfe06e89a485f57567db21f12c33a903d80d53f659f6e3942375ebf4fbda7"
+    },
+    {
+      "page": 211,
+      "characters": 455,
+      "cjk_characters": 314,
+      "sha256": "b7eb75334c1d4413e46c8d712f55f7f17cccbff03960e130f17e5b5dc5340b86"
+    },
+    {
+      "page": 212,
+      "characters": 602,
+      "cjk_characters": 443,
+      "sha256": "6c84c8bce5ce60ef8d018f52f263de54336642582ed46d322c3c9e9b0fc7d593"
+    },
+    {
+      "page": 213,
+      "characters": 636,
+      "cjk_characters": 513,
+      "sha256": "eb5e62d924fc96cd09d970f5bdc476a970945f1854b6d8ce916a241ccd90c048"
+    },
+    {
+      "page": 214,
+      "characters": 567,
+      "cjk_characters": 410,
+      "sha256": "e11453ec6ea2be38cc8d839ff08a806b3aa5db74057861fa22097b1dbf59c82a"
+    },
+    {
+      "page": 215,
+      "characters": 516,
+      "cjk_characters": 389,
+      "sha256": "d396df233fce02deae03717c44135cd2e6bc052221c3d9541bcdff31a3cf4864"
+    },
+    {
+      "page": 216,
+      "characters": 545,
+      "cjk_characters": 376,
+      "sha256": "0879ded282634bdaee0a9209b22819efd157973f18c0972c9d9261cdf4285e89"
+    },
+    {
+      "page": 217,
+      "characters": 523,
+      "cjk_characters": 385,
+      "sha256": "915ca94a8fadbc601f9336dd8c1aade3b7d153894241f30c89d40b3b8ba00c11"
+    },
+    {
+      "page": 218,
+      "characters": 534,
+      "cjk_characters": 385,
+      "sha256": "3c7a215d4a87e2770c6dbee9905563f618911961b0bdedb88335a9040c5db2fd"
+    },
+    {
+      "page": 219,
+      "characters": 628,
+      "cjk_characters": 521,
+      "sha256": "c376e072a471ddffad0d3ee9b80765e2a0faf3960957afe49c21a717dbb70b03"
+    },
+    {
+      "page": 220,
+      "characters": 586,
+      "cjk_characters": 444,
+      "sha256": "7c78d365efc6f9f17d507b9ddade0f786c553f980599b741ff2b055db105dd31"
+    },
+    {
+      "page": 221,
+      "characters": 502,
+      "cjk_characters": 355,
+      "sha256": "0cb1bd5b856ec575f202c0de4c31ecf419d49c706ae560efd903b2398c963edf"
+    },
+    {
+      "page": 222,
+      "characters": 514,
+      "cjk_characters": 360,
+      "sha256": "bc98119e897051dd4af1590b7c134cc56f093fe3f78b7ad7a78ca0d4d1b0b36b"
+    },
+    {
+      "page": 223,
+      "characters": 600,
+      "cjk_characters": 468,
+      "sha256": "5d2b51c2a3a42a7a02b8af0626707ace43addb77a377f665d1ba82d7caf4be87"
+    },
+    {
+      "page": 224,
+      "characters": 566,
+      "cjk_characters": 410,
+      "sha256": "b5faf7f1edb5a20b8a85e5077cf4755f299c12c3a4ddf53a3311198b842792cd"
+    },
+    {
+      "page": 225,
+      "characters": 591,
+      "cjk_characters": 463,
+      "sha256": "050a4f8a58cfe7986461843103ba6e1dfc28fa9c7e8736a49074c60c9863e4df"
+    },
+    {
+      "page": 226,
+      "characters": 608,
+      "cjk_characters": 467,
+      "sha256": "e756c34b7efd855875222bc982c646df6e9fa8ddb13ce57c777f0d2a94928302"
+    },
+    {
+      "page": 227,
+      "characters": 549,
+      "cjk_characters": 438,
+      "sha256": "3b53987c36222891e9695728e83ac52950f3a390230571fd0644a2ff6977c0f2"
+    },
+    {
+      "page": 228,
+      "characters": 576,
+      "cjk_characters": 413,
+      "sha256": "5765efb6ff0804383273ad887e640c9f4ceb3007f314858f38ffaf1fa0d9b737"
+    },
+    {
+      "page": 229,
+      "characters": 538,
+      "cjk_characters": 392,
+      "sha256": "e018a8b9a4d0451e8125be6e96330250c53739f1c524e939ecc061f866188ab2"
+    },
+    {
+      "page": 230,
+      "characters": 595,
+      "cjk_characters": 446,
+      "sha256": "0f8ddcbce4b265fb5bbaefc0b9e54570efa3975e80204ebdc28e029ed62963c9"
+    },
+    {
+      "page": 231,
+      "characters": 523,
+      "cjk_characters": 391,
+      "sha256": "5d0b2b86a565fef538c1c0ede30d31322ef1cac95990a61c0e2aa143f2e918f7"
+    },
+    {
+      "page": 232,
+      "characters": 562,
+      "cjk_characters": 427,
+      "sha256": "5cfb6f48feb59bbeb9f6f1771f8abb0982843a3cfbd97510f670566c2e6aa7c0"
+    },
+    {
+      "page": 233,
+      "characters": 470,
+      "cjk_characters": 343,
+      "sha256": "16fe8e1bda3168f8080c60229c9099042c13b1d92e3f842cd57411766482fa3f"
+    },
+    {
+      "page": 234,
+      "characters": 495,
+      "cjk_characters": 345,
+      "sha256": "482f3b24c627020812c0024b7dd1987321cb146c2526d2048b2a3fd052b2a378"
+    },
+    {
+      "page": 235,
+      "characters": 552,
+      "cjk_characters": 367,
+      "sha256": "7d6565beb158b3c7334fc8efba0a75f130066dfbd51f593f196bc18fb33d11be"
+    },
+    {
+      "page": 236,
+      "characters": 526,
+      "cjk_characters": 350,
+      "sha256": "19468356221ced17c0625c3c95db3d7fa9944946b19df19c32768bd30a0f372f"
+    },
+    {
+      "page": 237,
+      "characters": 563,
+      "cjk_characters": 405,
+      "sha256": "dcb19cd923bf305b565961bdcdb942d9245aebd9c8122d4f8b5eb3d17735f14c"
+    },
+    {
+      "page": 238,
+      "characters": 601,
+      "cjk_characters": 420,
+      "sha256": "5979cb957b0609f365524201d1d707ef03d745f202906e6ede5c5b87e24d3476"
+    },
+    {
+      "page": 239,
+      "characters": 567,
+      "cjk_characters": 446,
+      "sha256": "acaf2e9d5584a0d683e85b54c189d0fd7512644723dea49aef38e8790341765a"
+    },
+    {
+      "page": 240,
+      "characters": 552,
+      "cjk_characters": 384,
+      "sha256": "b3e8fae48fccc058df50fe6af3ea21d947e98535e909c49c411f4db0a46eec39"
+    },
+    {
+      "page": 241,
+      "characters": 513,
+      "cjk_characters": 366,
+      "sha256": "d8690c66e3be4cf7e7202ce89d476126bfee647b159cecce805206f5b57dfa11"
+    },
+    {
+      "page": 242,
+      "characters": 147,
+      "cjk_characters": 89,
+      "sha256": "76a84174c5c7c0acb36b4889f1b81c61e9819992f9e44a0a1993619a2719c990"
+    },
+    {
+      "page": 243,
+      "characters": 30,
+      "cjk_characters": 13,
+      "sha256": "0f7d175aa129e07e0a50d5f6c83128d10dc15947570dd944e5ab725c945a63f5"
+    },
+    {
+      "page": 244,
+      "characters": 7,
+      "cjk_characters": 6,
+      "sha256": "d1f6e67a250d3c3aa464351ede123ab884f555c933395c6ca141c6796bca7a7f"
+    },
+    {
+      "page": 245,
+      "characters": 349,
+      "cjk_characters": 230,
+      "sha256": "48a28d4482029f3427ffcd2e0e6b9bbd1597e7ce83693f50308b6bd99c1817eb"
+    },
+    {
+      "page": 246,
+      "characters": 586,
+      "cjk_characters": 393,
+      "sha256": "9245447ec55b638b4ea3ef3bd7a0aedc88e20e5e952ca7a1e9cb5fbeea5cb3af"
+    },
+    {
+      "page": 247,
+      "characters": 505,
+      "cjk_characters": 351,
+      "sha256": "2a84f64a6f18f07a175246e65807bfb29f5547f6e6d7f10fc79fd225ed3c6a60"
+    },
+    {
+      "page": 248,
+      "characters": 564,
+      "cjk_characters": 397,
+      "sha256": "bbe1b9a8a32655b4c92dc9f289c1a185350cfcaa0034a6f880b4c140b22b60d8"
+    },
+    {
+      "page": 249,
+      "characters": 580,
+      "cjk_characters": 451,
+      "sha256": "7546319ca0aaf2b6e4a64da0694a669acc1c1e7ec768d611aa8f6aa9dc1bfb71"
+    },
+    {
+      "page": 250,
+      "characters": 655,
+      "cjk_characters": 479,
+      "sha256": "b10673c8f2870e1ba6bbf7e7dfc862899e06173fe726e40bfa123240a93e1733"
+    },
+    {
+      "page": 251,
+      "characters": 547,
+      "cjk_characters": 404,
+      "sha256": "3daf02f1f4a4e4f2cd704f701737a9644f68b2da653aa0e54c52e649c36a6453"
+    },
+    {
+      "page": 252,
+      "characters": 651,
+      "cjk_characters": 416,
+      "sha256": "162c3452a2d871f7ed7b1a301ac23e3df4863ebda2d24c770dfbf35538fc13bd"
+    },
+    {
+      "page": 253,
+      "characters": 470,
+      "cjk_characters": 334,
+      "sha256": "e69e7b22181711c55303ab6d0d9476ed3895e0a1a0f294bfd1a565c5ab0dc048"
+    },
+    {
+      "page": 254,
+      "characters": 604,
+      "cjk_characters": 450,
+      "sha256": "da554e37b17ce8a880822f2dbb2e4b03179dc6ac0d32312c769f36625ce3c080"
+    },
+    {
+      "page": 255,
+      "characters": 586,
+      "cjk_characters": 466,
+      "sha256": "3ca650ce2adafcd8d6e825488587714484df2276049c0c3ae307834758bae72b"
+    },
+    {
+      "page": 256,
+      "characters": 538,
+      "cjk_characters": 354,
+      "sha256": "fcb0bf401214fec215d20171ed73f26991af77bc638bd6e1a28894c51ff1c6a5"
+    },
+    {
+      "page": 257,
+      "characters": 549,
+      "cjk_characters": 412,
+      "sha256": "84447b5074efd02ce66cdb809a81fc6e1f82851e25f55e5bd97f70f9e8a94055"
+    },
+    {
+      "page": 258,
+      "characters": 592,
+      "cjk_characters": 428,
+      "sha256": "3049fbff2f7e8de54ff6535496f1a31bc69282d7afad2a4f8ff5fc7b81c6da27"
+    },
+    {
+      "page": 259,
+      "characters": 484,
+      "cjk_characters": 351,
+      "sha256": "32e60eaf3503986a4b94db1a496c7e694f53888928f213e0ff50d7cf04fc5edd"
+    },
+    {
+      "page": 260,
+      "characters": 540,
+      "cjk_characters": 375,
+      "sha256": "04940cd210a74bbdab503715b3f4bf18388a0fda67c0a5737bbafb917be53026"
+    },
+    {
+      "page": 261,
+      "characters": 535,
+      "cjk_characters": 400,
+      "sha256": "8c0da6d4542c30aaf8f63c36137d17512cf33fe6c9a0d63729a470f105934629"
+    },
+    {
+      "page": 262,
+      "characters": 598,
+      "cjk_characters": 417,
+      "sha256": "dd2e4f6795f9eaa2892e52dc9c0dce37cc1c3865f4685cc03a33059892caaa08"
+    },
+    {
+      "page": 263,
+      "characters": 515,
+      "cjk_characters": 393,
+      "sha256": "7f4fe0bca12adfbdb515aab4d48cbb01a8a71d3ed2424359b5b5e3dc0e6a001b"
+    },
+    {
+      "page": 264,
+      "characters": 545,
+      "cjk_characters": 379,
+      "sha256": "eb57018cefdc1ac5d7aef783b473a4657c8a85750228079e86166ea0ed945d70"
+    },
+    {
+      "page": 265,
+      "characters": 518,
+      "cjk_characters": 390,
+      "sha256": "78f9ce559c4abb51673ed1de78c069bb49d2df3553d506c18bda6ecfa4b8a43d"
+    },
+    {
+      "page": 266,
+      "characters": 598,
+      "cjk_characters": 432,
+      "sha256": "5b7615c724a8af5cbd732416bc4d42ec71d5dc1bf54bb0c45de2cab2edbc3bb8"
+    },
+    {
+      "page": 267,
+      "characters": 540,
+      "cjk_characters": 410,
+      "sha256": "f92b2239af6b01ad64f465850af123cbe5f1ff5bd8eb4610e60484a9055edd60"
+    },
+    {
+      "page": 268,
+      "characters": 652,
+      "cjk_characters": 508,
+      "sha256": "147e920e532d16cd76a7633ba5dd7f9bec5d742a368bd50539578d25074e3d5b"
+    },
+    {
+      "page": 269,
+      "characters": 484,
+      "cjk_characters": 349,
+      "sha256": "39f3a0b3b98309da1ca482ad29e58efc49a6b095eec57590bc3b2f865e3f4a55"
+    },
+    {
+      "page": 270,
+      "characters": 547,
+      "cjk_characters": 410,
+      "sha256": "c30570c50cddaca61a5cf6052209158b804072626ca87f09d5c0256443a53f03"
+    },
+    {
+      "page": 271,
+      "characters": 576,
+      "cjk_characters": 469,
+      "sha256": "4f8262f8e7630b6dbd694258387110bdeb231d10deea097873a25ead72647dfa"
+    },
+    {
+      "page": 272,
+      "characters": 484,
+      "cjk_characters": 331,
+      "sha256": "ed186252e3e67db8970c80bab6f52a752fa7720cb053fbbdbb8dab2b03fe299f"
+    },
+    {
+      "page": 273,
+      "characters": 546,
+      "cjk_characters": 410,
+      "sha256": "ea552742f5ebc1bc17ad0a9f68a5bf66e153402c44bb35dd1651945f4f8e4702"
+    },
+    {
+      "page": 274,
+      "characters": 629,
+      "cjk_characters": 452,
+      "sha256": "bb37b1c860bf21ab9b9895a2c7f73575d1c937d49c038d369d03cc74a72b9d6f"
+    },
+    {
+      "page": 275,
+      "characters": 508,
+      "cjk_characters": 350,
+      "sha256": "4191f022f176f104d36bc29c8ff8f68237619b20d8d216eec02c3f3e283f0eb4"
+    },
+    {
+      "page": 276,
+      "characters": 538,
+      "cjk_characters": 396,
+      "sha256": "ea8e2c15f376c071d6f159e9ccd5477c9e3effbd11a86c462d308ea3cba8b8d8"
+    },
+    {
+      "page": 277,
+      "characters": 389,
+      "cjk_characters": 263,
+      "sha256": "73d0e61ed46a8f478b46e7dc9ffa7ee95d9ccb1258948661cf0179d0a5e75797"
+    },
+    {
+      "page": 278,
+      "characters": 446,
+      "cjk_characters": 246,
+      "sha256": "57e4d47a302b464852b3eb89cb60f6c65ae4e35e288d8795ca52de592c0491e0"
+    },
+    {
+      "page": 279,
+      "characters": 519,
+      "cjk_characters": 374,
+      "sha256": "20f14d732e35cfa2961ecb2d08bdc2643109af0473afc653875e19fa23d303b3"
+    },
+    {
+      "page": 280,
+      "characters": 111,
+      "cjk_characters": 64,
+      "sha256": "f269a500ce7c8ab3aa7701a57ea39fb94c2bca27b8a1d549c2c1a1dda9ec8c01"
+    },
+    {
+      "page": 281,
+      "characters": 17,
+      "cjk_characters": 9,
+      "sha256": "71652f318728b2654f6fe790dee53f355f98abfad637d7bc4a5acc31115e4141"
+    },
+    {
+      "page": 282,
+      "characters": 7,
+      "cjk_characters": 6,
+      "sha256": "33a40c3ecce3044fac15e928bfda875614ed55d70b6d6b4aa8629c154b5efecc"
+    },
+    {
+      "page": 283,
+      "characters": 381,
+      "cjk_characters": 306,
+      "sha256": "1440cd61cbef603fdb9c8fab13f180059bb1e7cb4422df58d29bf4ce39979759"
+    },
+    {
+      "page": 284,
+      "characters": 618,
+      "cjk_characters": 409,
+      "sha256": "75f4fd8ba427ee6176d88258b4fce01b0b204e28024746f776881f543ce00559"
+    },
+    {
+      "page": 285,
+      "characters": 502,
+      "cjk_characters": 369,
+      "sha256": "c4916f98c59638043869bcf4c4fc8284ab63f46bfce2cf613ef7cefac832366d"
+    },
+    {
+      "page": 286,
+      "characters": 686,
+      "cjk_characters": 532,
+      "sha256": "7643c6a68a2d7857f3d3ea1c36de251b822c3f5aebb515b19e981344238a5a68"
+    },
+    {
+      "page": 287,
+      "characters": 569,
+      "cjk_characters": 457,
+      "sha256": "19b540013fa86ccb019a27eb5e38de15b9dffd97f2db956c70e5bdf81b222c1e"
+    },
+    {
+      "page": 288,
+      "characters": 513,
+      "cjk_characters": 341,
+      "sha256": "85424ab121156f545ba6aaec279a11b00f6c836b0450098f8d21de1206ec233a"
+    },
+    {
+      "page": 289,
+      "characters": 534,
+      "cjk_characters": 388,
+      "sha256": "29d0d78e235eca06c83e31b797b2c89194ef5fd3acea85736089898677091440"
+    },
+    {
+      "page": 290,
+      "characters": 590,
+      "cjk_characters": 455,
+      "sha256": "cbd127c1554c1f2279f89fff6fe0e55e0cc90b82ccb3bd1c811f6476a2cc6b4e"
+    },
+    {
+      "page": 291,
+      "characters": 551,
+      "cjk_characters": 418,
+      "sha256": "a4ddaf2d5a23cf69e08db5e1171db586256ffd9ebae446c3bffc7d17848ae8ff"
+    },
+    {
+      "page": 292,
+      "characters": 607,
+      "cjk_characters": 459,
+      "sha256": "e6909511270a3f2a19e20c59bd00f198b237d0c08ef3abf474b0e6cf33954520"
+    },
+    {
+      "page": 293,
+      "characters": 540,
+      "cjk_characters": 420,
+      "sha256": "a0d431c7f3050375fd67d00f3984afb1a8264060085209eb702b2e7e4f666f82"
+    },
+    {
+      "page": 294,
+      "characters": 611,
+      "cjk_characters": 446,
+      "sha256": "74db37de7685b983da6654fc9487656cf93fd4bd8b9c4d1c0152343d3ab0a0d6"
+    },
+    {
+      "page": 295,
+      "characters": 534,
+      "cjk_characters": 411,
+      "sha256": "db801a2b9d07f323c34c9bc98640e5860e64e4dbd54564902209c43cebb1858c"
+    },
+    {
+      "page": 296,
+      "characters": 627,
+      "cjk_characters": 474,
+      "sha256": "07ac148eb0ea45fa6374a8757511aae5a36c5bfc6211f07b247474045bffc42f"
+    },
+    {
+      "page": 297,
+      "characters": 528,
+      "cjk_characters": 389,
+      "sha256": "41cf6360f1874e1d1abb84e856cd22cdf9a83f7349e479729ca053a49437b7ce"
+    },
+    {
+      "page": 298,
+      "characters": 601,
+      "cjk_characters": 437,
+      "sha256": "f4240498a87aea007ec1bec38f32f0f7d793b355e1ff8f7e09fd09eb397ec958"
+    },
+    {
+      "page": 299,
+      "characters": 591,
+      "cjk_characters": 473,
+      "sha256": "c1650672bedeb3d3421f6ceac66bc0a8c7b5cfb492bde80c27e6de64f3ecc8ff"
+    },
+    {
+      "page": 300,
+      "characters": 458,
+      "cjk_characters": 312,
+      "sha256": "8b3c089cc49df2f812620f33362ed191cf13b97b438e29e524609839689e3ced"
+    },
+    {
+      "page": 301,
+      "characters": 17,
+      "cjk_characters": 9,
+      "sha256": "71652f318728b2654f6fe790dee53f355f98abfad637d7bc4a5acc31115e4141"
+    },
+    {
+      "page": 302,
+      "characters": 468,
+      "cjk_characters": 354,
+      "sha256": "c9f293c24d39bdfe18efc042962e91a8def3618c4a55894bcdbfd6852d6abb94"
+    },
+    {
+      "page": 303,
+      "characters": 609,
+      "cjk_characters": 514,
+      "sha256": "83670ab146ecfa9134623a87c4be48aaac158e43d06bded8097a761f3c6b499d"
+    },
+    {
+      "page": 304,
+      "characters": 622,
+      "cjk_characters": 516,
+      "sha256": "cfabb23b2e7fb9a434e883c5066518f4143a2b8c93f898f09ed1bbef2115c4f0"
+    },
+    {
+      "page": 305,
+      "characters": 653,
+      "cjk_characters": 552,
+      "sha256": "3ba4f1d63e1652ccaa632c43d3aef646390bf3001bd31abc5bc2d53c959cac7f"
+    },
+    {
+      "page": 306,
+      "characters": 435,
+      "cjk_characters": 362,
+      "sha256": "70fe4a57440222944630ab476d268827ac837c83378b0abe8d04ceac677b2b09"
+    },
+    {
+      "page": 307,
+      "characters": 749,
+      "cjk_characters": 210,
+      "sha256": "038e0a1c8ce212c3a01a3f0cf47794cc8b7bc8391365ab60450e3b8101e0a9a0"
+    }
+  ],
+  "images": [
+    {
+      "page": 1,
+      "path": "figures/page-001.jpg",
+      "bytes": 267896,
+      "sha256": "a818b81bd1866d50f23a327c579c3de189534ec73a4e584ae97522f4f7b34dff"
+    },
+    {
+      "page": 2,
+      "path": "figures/page-002.jpg",
+      "bytes": 72751,
+      "sha256": "c218f5d2b9de6a610fa597fc5d8a4664c842eaf839e23a53d6f74ba1472604c5"
+    },
+    {
+      "page": 3,
+      "path": "figures/page-003.jpg",
+      "bytes": 63384,
+      "sha256": "c8bd66175f0f85eb14ff413bb9a32cca3adbe8d498e191ee5c608c8de4293717"
+    },
+    {
+      "page": 4,
+      "path": "figures/page-004.jpg",
+      "bytes": 95534,
+      "sha256": "1c9de3f42a5c418d2752c50e62f02b1569da8621310fe061df4ce55062eb294f"
+    },
+    {
+      "page": 5,
+      "path": "figures/page-005.jpg",
+      "bytes": 142686,
+      "sha256": "58cbdb6014b4fe592fdc1f6c0d1a2aee4d27eef43e84da3455b1daccb7d51f0f"
+    },
+    {
+      "page": 6,
+      "path": "figures/page-006.jpg",
+      "bytes": 26579,
+      "sha256": "4b4f3358a33e28b080f48aaba77818ca25b3bf870bfd157ec3b42a5bfda27469"
+    },
+    {
+      "page": 7,
+      "path": "figures/page-007.jpg",
+      "bytes": 205011,
+      "sha256": "c391363dbb1f39a9854b266b3e9b59a1a59afcd6aedc320fefcabef08152629f"
+    },
+    {
+      "page": 82,
+      "path": "figures/page-082.jpg",
+      "bytes": 20068,
+      "sha256": "a0403816b35eb6768005896e67177a39ebf811379c695370a69a9ded833b7d8c"
+    },
+    {
+      "page": 136,
+      "path": "figures/page-136.jpg",
+      "bytes": 58104,
+      "sha256": "26d3248cac839f720df67ea635d25879240834ccd44e5ea587e390265b6137fc"
+    },
+    {
+      "page": 193,
+      "path": "figures/page-193.jpg",
+      "bytes": 20020,
+      "sha256": "042db79ccf9d6de92965aa2f1d5b1d2b59fecd4c83d5e2805a36745f8a54827e"
+    },
+    {
+      "page": 194,
+      "path": "figures/page-194.jpg",
+      "bytes": 50744,
+      "sha256": "de6f4dc5d55d0f7f9e6b4af417d9ffbb2f6161b0e539013982a810cd8c21518f"
+    },
+    {
+      "page": 243,
+      "path": "figures/page-243.jpg",
+      "bytes": 24224,
+      "sha256": "666ec01bc2934ee8a89e33c5c732f7f650e8f8ddd5aa63eb17ae93383c49c39d"
+    },
+    {
+      "page": 244,
+      "path": "figures/page-244.jpg",
+      "bytes": 45081,
+      "sha256": "88ab4a56842f6798c1ab6be7d8ed9f098ce66f31f2ea2d19352482df3a8bf945"
+    },
+    {
+      "page": 281,
+      "path": "figures/page-281.jpg",
+      "bytes": 19706,
+      "sha256": "29496e770a5061a00ee1f917b323e9c4146105431dfbae55afa97cd927856fcc"
+    },
+    {
+      "page": 282,
+      "path": "figures/page-282.jpg",
+      "bytes": 63921,
+      "sha256": "17000124f6a4402614ab7a597b45e1262cc262497df18d30bbd628389fd84cde"
+    },
+    {
+      "page": 301,
+      "path": "figures/page-301.jpg",
+      "bytes": 20207,
+      "sha256": "6e07097d39005ebab4ec1436653681a930845abe83d7a020eda02658ce5876e1"
+    },
+    {
+      "page": 307,
+      "path": "figures/page-307.jpg",
+      "bytes": 241813,
+      "sha256": "bba899c2f73ae42e756864fbde6d92d879049ccb09122f1d78e88b9dfb09c809"
+    }
+  ]
+}
