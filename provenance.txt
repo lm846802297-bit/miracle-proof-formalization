@@ -1,42 +1,22 @@
 Project: miracle-proof-formalization
-Milestone: v0.2 general theory refactor and synthetic negative controls
+Milestone: refocus on the original mystery-fiction miracle-proof problem
 Date: 2026-12-10
 Repository: https://github.com/lm846802297-bit/miracle-proof-formalization
-Working branch: research/general-explanation-space-20261210
+Branch: research/general-explanation-space-20261210
 PR: #3 (Draft)
-The branch was rebased onto the latest main commit, which contains the source OCR and page-image archive. Those main-branch files were preserved.
-Latest main base commit: 04d31ebfb17a4f846d5799de220c71d720f219b8
-Milestone implementation commit (before documentation-only refresh): 0bae321ab5234b0fb110a7e295e4e6efb75c4306
+Base main commit: 04d31ebfb17a4f846d5799de220c71d720f219b8
+Previous theory milestone: aeeb459a441f712bbcc6de46c308af0145e617fc
 
-Environment:
-OS: Debian GNU/Linux 13.3 (trixie)
-Kernel: Linux 6.18.64 x86_64
-CPU: AMD EPYC 9V74 80-Core Processor; 5 visible vCPUs
-Python: 3.13.5
-Git: 2.47.3
-Lean: unavailable
-Lake: unavailable
-Z3: unavailable
-cvc5: unavailable
-Network: outbound DNS unavailable in the current container
+Fixed research object:
+Prove, in a honkaku mystery, that every ordinary trick is impossible and infer a miracle from the story's independently stated exhaustive classification. General theory remains restricted to this problem. No originality or publication-novelty requirement.
 
-Formal target:
-Lean: leanprover/lean4:v4.30.0
-Mathlib: v4.30.0
-No Lean build is claimed in this milestone.
+This update:
+- Rewrote README and theory/specification/research-plan documents to fix the mystery-fiction scope.
+- Added MiracleProof/MysteryCase.lean with the main miracle-existence theorem.
+- Added the new module to the default import.
+- Retained the soundness/coverage distinction and the finite omitted-trick negative control.
+- Kept the novel-specific pilot separate pending kernel validation.
 
-Local execution:
-Command: python3 -m unittest -v tests/test_synthetic_models.py
-Result: 6 tests passed; see synthetic_test_output.txt
-The Python tests are finite controls only. They do not replace the Lean proof of the symbolic Nat example.
-
-Research updates:
-- Core semantics now separates ordinary exclusion from alternative classification.
-- Representation soundness and coverage are independent propositions.
-- Uniform coverage and evidence-relative coverage are distinguished.
-- End-to-end symbolic and checked-UNSAT composition theorems were added as Lean source.
-- Synthetic negative control demonstrates an omitted ordinary history with zero represented candidates.
-- Bounded-search false negative demonstrates that a small search region cannot support global exclusion without a coverage theorem.
-- Second-pass literature identified Grastien et al. (2023), Feng et al. (2024), and Ball et al. (2002) as close existing work. Novelty remains unestablished.
-
-The novel pilot remains preserved on the GitHub branch and is intentionally excluded from the general theory's default import.
+Environment and previous synthetic tests:
+The previous milestone recorded Debian GNU/Linux 13.3, Linux x86_64, Python 3.13.5, and 6/6 finite Python tests passing.
+Lean 4.30.0 / Mathlib v4.30.0 compilation and solver-certificate validation remain pending. No Lean kernel result is claimed for the new MysteryCase module.

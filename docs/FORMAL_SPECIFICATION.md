@@ -1,18 +1,25 @@
-# Formal Specification (v0.2 draft)
+# Formal Specification: Miracle Proof in Mystery Fiction
 
-## 1. Ordinary-explanation semantics
+## 1. Case semantics
 
-An ordinary-explanation problem is P=(H,B,E,O), where H is the type of complete histories, B(h) is admissibility under the background model, E(h) is compatibility with the current evidence, and O(h) means that the history uses an ordinary mechanism.
+A case is based on:
+- H: complete event histories permitted by the story;
+- B(h): background constraints, including ordinary physical and human rules;
+- E(h): compatibility with the accepted clues;
+- O(h): ordinary-trick histories;
+- M(h): miracle histories, specified independently.
 
 \[
-\operatorname{Ord}(P) := \exists h\in H,\ B(h)\land E(h)\land O(h).
+\operatorname{Ord}(P):=\exists h\in H,\ B(h)\land E(h)\land O(h).
 \]
 
-The core model-relative exclusion theorem is not Ord(P). It is independent of any alternative class.
+\[
+\operatorname{Mir}(P):=\exists h\in H,\ B(h)\land E(h)\land M(h).
+\]
 
-## 2. Symbolic explanation spaces
+## 2. Symbolic ordinary-trick representation
 
-A symbolic explanation space is a type A with a denotation relation D:A x H -> Prop. Two independent contracts are required.
+Let A be the type of symbolic trick descriptions and D(a,h) mean that a denotes history h.
 
 Soundness:
 \[
@@ -24,68 +31,72 @@ Evidence-relative coverage:
 B(h)\land E(h)\land O(h)\Rightarrow\exists a\in A:D(a,h).
 \]
 
-A candidate a is consistent when
+Candidate consistency:
 \[
-\exists h,\ B(h)\land E(h)\land D(a,h).
+\operatorname{Cand}(a):=\exists h,\ B(h)\land E(h)\land D(a,h).
 \]
 
-Under both contracts:
+The equivalence theorem is:
 \[
-\operatorname{Ord}(P)\iff\exists a\in A:\operatorname{Candidate}(a).
+\operatorname{Ord}(P)\iff\exists a\in A:\operatorname{Cand}(a).
 \]
 
-Thus refuting every symbolic candidate excludes the concrete ordinary class. No finiteness assumption is imposed on A.
+This is the formal response to the unanticipated \(T_{n+1}\): the model covers histories by their structure and constraints, rather than by a finite list of known trick names.
 
-Uniform coverage is stronger:
+## 3. Main exclusion theorem
+
+If soundness and coverage hold, then:
 \[
-B(h)\land O(h)\Rightarrow\exists a\in A:D(a,h).
+\left(\forall a\in A,\ \neg\operatorname{Cand}(a)\right)
+\Rightarrow
+\neg\operatorname{Ord}(P).
 \]
-It implies evidence-relative coverage for every observation predicate. Evidence-relative coverage suffices for one case; uniform coverage is preferable for a reusable explanation language.
 
-## 3. Global encoding
-
-A global encoding F(h) must satisfy both directions:
+A global encoding F(h) is acceptable only if:
 \[
-F(h)\Rightarrow B(h)\land E(h)\land O(h),
+F(h)\iff B(h)\land E(h)\land O(h).
+\]
+A checked proof of \(\neg\exists h,F(h)\) then establishes ordinary-trick exclusion.
+
+## 4. Miracle inference
+
+The story must establish:
+\[
+B(h)\land E(h)\Rightarrow O(h)\lor M(h),
 \]
 \[
-B(h)\land E(h)\land O(h)\Rightarrow F(h).
+O(h)\land M(h)\Rightarrow\bot,
 \]
-Only then is not exists h, F(h) equivalent to not Ord(P).
-
-## 4. Bounded search
-
-For a bounded region W_k(h), bounded UNSAT establishes only
 \[
-\neg\exists h:B(h)\land E(h)\land O(h)\land W_k(h).
+\exists h,\ B(h)\land E(h).
 \]
-To infer unbounded exclusion, prove
+
+Then:
+\[
+\neg\operatorname{Ord}(P)\Rightarrow\operatorname{Mir}(P).
+\]
+
+This makes the intended inference explicit and prevents an incomplete trick list from being mistaken for proof of miracle.
+
+## 5. Bounded search
+
+For a search region W_k:
+\[
+\neg\exists h:B(h)\land E(h)\land O(h)\land W_k(h)
+\]
+does not imply global exclusion unless:
 \[
 B(h)\land E(h)\land O(h)\Rightarrow W_k(h)
 \]
-for every relevant history, or supply a cutoff theorem or inductive invariant.
+has been proved, or a completeness threshold/cutoff theorem supplies the equivalent guarantee.
 
-## 5. Alternative classification
+## 6. Source-to-model adequacy
 
-An alternative class X(h) is introduced separately. The classification contract is
-\[
-B(h)\land E(h)\Rightarrow O(h)\lor X(h).
-\]
-Disjointness and evidence consistency are separately recorded. X is not defined as the complement of the current candidate list.
+Every accepted story fact used as a constraint must be traceable to its source location. Every ordinary background rule must be stated explicitly. The formal event-history language must represent every ordinary action allowed by those rules. This is the case-specific coverage argument.
 
-## 6. External model adequacy
+## 7. Lean implementation
 
-Let R be target-domain histories and encode:R->H. To transfer formal exclusion back to the target domain, every relevant real ordinary history must map to a formal admissible, evidence-compatible ordinary history:
-\[
-RealEvidence(r)\land RealOrdinary(r)\Rightarrow
-B(encode(r))\land E(encode(r))\land O(encode(r)).
-\]
-This one-way over-approximation contract is sufficient for exclusion: a real ordinary counterexample would induce a formal one. The reverse direction is unnecessary because formal witnesses may be spurious.
-
-## 7. End-to-end theorem chain
-
-The symbolic route composes external adequacy, representation soundness, representation coverage, and refutation of every symbolic candidate. The global route composes external adequacy, global encoding soundness/completeness, and an independently checked UNSAT certificate. MiracleProof/Pipeline.lean contains these composition theorems.
-
-## 8. Trust and provenance
-
-Record the history semantics, domain-to-model bridge, representation or encoding contract, certificate parser/checker, Lean kernel and imported libraries, source commit and hashes, exact inputs, solver versions and parameters, native output, and independent certificate result. No result is kernel-checked until lake build succeeds in the recorded environment.
+- MiracleProof/Core.lean: ordinary histories and symbolic trick-space contracts.
+- MiracleProof/MysteryCase.lean: miracle classification and the main miracle-existence theorem.
+- MiracleProof/Certificates.lean: verified UNSAT certificates.
+- MiracleProof/Pipeline.lean: end-to-end exclusion.

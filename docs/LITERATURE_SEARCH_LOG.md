@@ -1,31 +1,29 @@
-# Literature Search Log (2026-12-10)
+# Technical Literature Search Log (2026-12-10)
 
-## First pass
-- Reiter (1987): foundational model-based diagnosis.
-- Grastien, Haslum, and Thiebaux (2023): closest general framework; implicit and potentially infinite hypothesis spaces; system model assumed complete.
-- Eiter and Gottlob (1995): complexity of logic-based abduction.
-- Koopmann et al. (2020): complete signature-based abduction in expressive description logics.
-- Metodi et al. (2014): SAT encoding for model-based diagnosis.
-- Christopher and Grastien (2024): critical observations preserving minimal diagnosis.
-- Lammich (2020): verified DRAT certificate checker.
-- Clarke et al. (2004), Kroening et al. (2011): bounded-model-checking completeness thresholds.
+Purpose: identify formal methods that can help prove the project's fixed target, namely miracle existence in a honkaku mystery after all ordinary tricks have been excluded. This is a technical reference log, not an originality assessment.
 
-## Second pass
-Feng, Marsso, and Chechik (2024), Diagnosis via Proofs of Unsatisfiability for First-Order Logic with Relational Objects, DOI 10.1145/3691620.3695522 (citation verified). FOL* has a finite-domain property, but UNSAT must hold across every finite, unbounded domain. Their proof rules derive sound over-approximations, invoke background-theory reasoning, and provide a proof checker. They also project UNSAT proofs into diagnoses. This overlaps with a generic claim to provide proof-carrying UNSAT for unbounded event histories.
+## Model-based diagnosis and implicit hypotheses
+- Reiter (1987): foundational consistency-based diagnosis.
+- Grastien, Haslum, and Thiebaux (2023), DOI 10.48550/arXiv.2309.16180: arbitrary and potentially infinite hypothesis spaces, implicit representations, consistency test solvers, and generalized conflicts.
 
-Public artifact: NickF0211/LEGOS-Proof-Artifact, default branch master. It contains Python FOL* checking code, proof reader, constraint solver, PySMT/Z3 requirements, and case studies. It is not a Lean development. Some source paths retain TODO/assumption branches and require audit before use in a trusted chain.
+Use: symbolic representation of ordinary tricks without listing each named mechanism.
 
-Ball, Podelski, and Rajamani (2002), Relative Completeness of Abstraction Refinement for Software Model Checking, DOI 10.1007/3-540-46002-0_12 (citation verified). Relative completeness and refinement loops are established formal verification concepts.
+## Proof-producing UNSAT
+- Feng, Marsso, and Chechik (2024), DOI 10.1145/3691620.3695522: proof rules, sound over-approximations, proof checking for FOL* UNSAT, and proof-based diagnoses.
+- Public artifact: NickF0211/LEGOS-Proof-Artifact, default branch master. It contains Python FOL* proof checking, PySMT/Z3 integration, and case studies.
 
-## Revised novelty boundary
-The combination of infinite symbolic hypothesis spaces, test-based diagnosis, checked UNSAT certificates, and abstraction refinement is not new in itself. The narrower candidate question is how to specify, audit, and refine domain-to-model and event-history coverage contracts, and compose them with independently checked exclusion certificates. Novelty remains unestablished.
+Use: reference architecture for a solver/certificate layer. The artifact is a software implementation and is not itself a Lean kernel proof.
 
-## Verified citation identities
-- Reiter (1987), 10.1016/0004-3702(87)90062-2
-- Eiter and Gottlob (1995), 10.1145/200836.200838
-- Grastien et al. (2023), 10.48550/arXiv.2309.16180
-- Christopher and Grastien (2024), 10.1016/j.artint.2024.104116
-- Metodi et al. (2014), 10.1613/jair.4503
-- Lammich (2020), 10.1007/s10817-019-09525-z
-- Feng et al. (2024), 10.1145/3691620.3695522
-- Ball et al. (2002), 10.1007/3-540-46002-0_12
+## Abstraction refinement
+- Ball, Podelski, and Rajamani (2002), DOI 10.1007/3-540-46002-0_12: relative completeness of abstraction refinement.
+
+Use: possible refinement method if a symbolic trick model yields a concrete omitted ordinary history.
+
+## Bounded completeness
+- Clarke et al. (2004), Kroening et al. (2011): completeness thresholds for bounded model checking.
+
+Use: justify any finite temporal or event-count bound before drawing an unbounded exclusion conclusion.
+
+## Project relevance
+
+These methods support the formal proof of the original mystery-fiction problem. They do not change the research object.

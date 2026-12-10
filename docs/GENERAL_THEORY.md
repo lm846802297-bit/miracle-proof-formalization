@@ -1,56 +1,119 @@
-# General Theory: Proof-Carrying Explanation-Space Completeness
+# General Theory: Proving a Miracle in a Honkaku Mystery
 
-## 1. Research question
+## 1. Fixed research question
 
-Given a background model and partial evidence, can we certify that every admissible ordinary history is represented and then prove that no such history is compatible with the evidence?
+Can a mystery's internal reasoning prove that a miracle exists by proving that every ordinary trick is impossible?
 
-The project separates a model-relative theorem from a domain-level conclusion. A solver can prove that a formal model has no witness; a domain-level conclusion additionally requires a justified bridge showing that every relevant real ordinary history maps into that formal model.
+The target is the logic of 本格推理小说. The general theory is a tool for solving this question, not a change to a broader research object.
 
-## 2. Semantic core
+## 2. Histories and story constraints
 
-Let H be histories, B(h) background-model admissibility, E(h) evidence compatibility, and O(h) ordinary-mechanism membership. Define
+Let H be the space of complete event histories compatible with the story's setting. A history records, as needed, the agents, objects, actions, locations, temporal order, state changes, causal relations, and observations.
+
+Let:
+- B(h): the history obeys the background conditions established by the story, including ordinary physical and human constraints;
+- E(h): the history is compatible with all accepted clues and observations;
+- O(h): the history is realizable through an ordinary trick;
+- M(h): the history realizes the miracle proposition considered by the story.
+
+Define the ordinary explanation space:
 
 \[
 \Omega_O(B,E)=\{h\in H:B(h)\land E(h)\land O(h)\}.
 \]
 
-The core exclusion problem is \(\Omega_O(B,E)=\varnothing\). This theorem is independent of any exceptional or miraculous class.
+The central proof obligation is:
 
-## 3. Symbolic representation
+\[
+\boxed{\Omega_O(B,E)=\varnothing.}
+\]
 
-Let A be a symbolic hypothesis type and D(a,h) mean that a represents concrete history h. Require two separate contracts:
+## 3. The unseen-trick problem
 
-- Soundness: \(D(a,h)\Rightarrow O(h)\).
-- Evidence-relative coverage: \(B(h)\land E(h)\land O(h)\Rightarrow\exists a\in A:D(a,h)\).
+A finite list of known tricks cannot establish completeness. There may always be a further possibility \(T_{n+1}\).
 
-Under both, an ordinary explanation exists iff at least one symbolic candidate is consistent. A need not be finite. Uniform coverage over all admissible ordinary histories is stronger and supports reuse across observations.
+The formal strategy is to represent a trick by its complete event history rather than by a name or genre label. A symbolic hypothesis \(a\) denotes one or more concrete histories through \(D(a,h)\).
 
-## 4. Global encoding and certificates
+Two obligations are separate:
 
-A global formula F(h) must be equivalent to \(B(h)\land E(h)\land O(h)\). A checked UNSAT certificate for F then excludes the model-relative ordinary class. The source-to-encoding equivalence and certificate-checker soundness remain explicit proof obligations.
+**Soundness**
+\[
+D(a,h)\Rightarrow O(h).
+\]
 
-## 5. Bounded search
+Every represented model is genuinely an ordinary trick.
 
-A bounded no-witness result is global only when a proved completeness threshold, cutoff theorem, or invariant shows that every relevant ordinary history lies within the bound. The synthetic example at h=12 demonstrates the failure of an arbitrary cutoff h<10.
+**Coverage**
+\[
+B(h)\land E(h)\land O(h)\Rightarrow
+\exists a\in A:D(a,h).
+\]
 
-## 6. Alternative classification
+Every ordinary trick compatible with the story's clues is represented, including tricks that were not anticipated by the investigators.
 
-An alternative class X is independently specified. To infer X after excluding O, prove \(B(h)\land E(h)\Rightarrow O(h)\lor X(h)\), plus evidence consistency. X is never defined as the complement of the current list of hypotheses.
+Under these contracts:
 
-## 7. External adequacy
+\[
+\exists h:B(h)\land E(h)\land O(h)
+\iff
+\exists a\in A:\operatorname{Candidate}(a).
+\]
 
-A target-domain bridge maps every real evidence-compatible ordinary history to a formal admissible, evidence-compatible ordinary history. This one-way direction is sufficient for exclusion: any real counterexample would create a formal counterexample. The reverse direction is unnecessary because formal witnesses may be spurious.
+Consequently, refuting every symbolic candidate excludes the entire ordinary-trick space. The hypothesis type A may be infinite; named-trick enumeration is unnecessary.
 
-## 8. Research status and novelty boundary
+The central mathematical work is to construct A and D from a sufficiently expressive event-history language and prove coverage. Merely declaring coverage as an assumption does not solve the problem.
 
-Model-based diagnosis already handles implicit and potentially infinite hypothesis spaces (Grastien, Haslum & Thiébaux, 2023). FOL* proof-carrying UNSAT over finite but unbounded domains and proof-based diagnosis already exist (Feng, Marsso & Chechik, 2024). Relative completeness of abstraction refinement is also established (Ball, Podelski & Rajamani, 2002).
+## 4. From ordinary-trick exclusion to miracle
 
-The candidate research question is therefore narrower: how to specify, audit, and refine domain-to-model and event-history coverage contracts when ordinary mechanisms are open-ended, and compose those contracts with independently checked exclusion certificates. Novelty remains unestablished.
+The miracle predicate M is specified independently of O. The inference requires the story-level classification:
 
-## 9. Validation order
+\[
+B(h)\land E(h)\Rightarrow O(h)\lor M(h),
+\]
 
-1. Prove the semantic contracts and composition theorems in Lean.
-2. Test finite omissions, symbolic infinite spaces, and bounded-search false negatives.
-3. Add proof-producing refinement when a concrete omitted history is found.
-4. Compare with CEGAR and LEGOS-Proof before choosing a backend.
-5. Only then use the novel as a source-grounded benchmark.
+together with disjointness of O and M and evidence consistency:
+
+\[
+\exists h:B(h)\land E(h).
+\]
+
+Then:
+
+\[
+\boxed{
+\Omega_O(B,E)=\varnothing
+\quad\Longrightarrow\quad
+\exists h:B(h)\land E(h)\land M(h).
+}
+\]
+
+This is a theorem about the story's stated classification and evidence. It does not define miracle as merely the complement of the tricks listed so far.
+
+## 5. Encoding clues and ordinary actions
+
+The representation should be built from structural ingredients, not a catalogue of trick names:
+
+- finite or explicitly bounded story agents and objects;
+- object identity, possession, transfer, concealment, and state changes;
+- actions and their preconditions/effects;
+- locations, reachability, visibility, and access;
+- event times, precedence, simultaneity, and duration;
+- ordinary physical constraints;
+- observations, testimony, and clue reliability as specified by the text.
+
+The story's clues become constraints on the same history. A proposed trick is a satisfying history of this system. An impossible ordinary trick is an inconsistent constraint system.
+
+The exact event vocabulary and any finite bounds must be justified from the story and the adopted ordinary background rules. A bounded search result requires a completeness theorem for its bound.
+
+## 6. Proof architecture
+
+1. Textual facts and declared ordinary laws define the case constraints.
+2. A complete symbolic event-history representation covers every ordinary trick.
+3. Lean proves the representation contracts.
+4. SAT/SMT or direct Lean reasoning refutes all histories satisfying the ordinary constraints.
+5. A checked certificate validates the solver's UNSAT result.
+6. The story-level classification theorem and evidence consistency yield the miracle theorem.
+
+## 7. Scope
+
+This framework is designed for the original mystery-fiction problem. Related work in diagnosis, abduction, model checking, and proof certificates may supply mathematical tools, but extending the project to those application domains is outside the present objective.

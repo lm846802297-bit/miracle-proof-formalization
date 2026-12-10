@@ -2,4 +2,5 @@ import MiracleProof.Core
 import MiracleProof.Certificates
 import MiracleProof.ExternalAdequacy
 import MiracleProof.Pipeline
+import MiracleProof.MysteryCase
 import MiracleProof.SyntheticExamples
